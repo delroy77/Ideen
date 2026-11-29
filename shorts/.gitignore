@@ -7,3 +7,5 @@ __pycache__/
 auto/skipped.json
 weekly/
 auto/candidates.json
+daily/*/src/
+daily/*/overlay.ass

@@ -28,6 +28,7 @@ Mit wenig Handarbeit regelmäßig Shorts produzieren (YouTube Shorts, TikTok, Re
 - `cut.py`: nur die gewählten Ausschnitte laden, transkribieren, `short.json` anlegen
 - `shortqueue.py`: Status der Shorts (draft → ready → posted)
 - `compile_week.py`: Wochen-Compilation in 16:9
+- `compile_daily.py`: Tagesvideos (~10 min, 16:9) aus `daily/<ordner>/plan.json`: WoW-Recap (WoW gibt es nicht mehr als Short) und ab PoE-2-Launch die Build-Übersicht mit Build-Box
 - `DAILY.md` / `WEEKLY.md`: Ablauf der geplanten Claude-Aufgaben (täglich 17:00 posten + Puffer füllen, sonntags 19:00 Compilation)
 - Creator-Name wird 5 s eingeblendet (`creator` in `short.json`)
 

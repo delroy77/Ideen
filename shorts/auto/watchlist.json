@@ -1,5 +1,5 @@
 {
- "_note": "channels = big English streamers (plus WoW/PoE specialists); pinned_games always count as trending; trending_games refreshed weekly (WEEKLY.md); priority_games get a big boost in their date range",
+ "_note": "channels = big English streamers (plus WoW/PoE specialists); pinned_games always count as trending; trending_games refreshed weekly (WEEKLY.md); priority_games get a big boost in their date range; daily_videos = topics that get one ~10 min video per day instead of shorts (DAILY.md step 3)",
  "max_age_days": 3,
  "min_minutes": 8,
  "per_channel": 3,
@@ -44,10 +44,7 @@
    "hot_boost": 2
   }
  ],
- "pinned_games": [
-  "WoW Forever",
-  "World of Warcraft Forever"
- ],
+ "pinned_games": [],
  "trending_games": [
   "GTA 6",
   "Fortnite",
@@ -236,6 +233,48 @@
    "creator": "Ruetoo",
    "hashtag": "Ruetoo",
    "url": "https://www.youtube.com/@Ruetoo0023/videos"
+  }
+ ],
+ "daily_videos": [
+  {
+   "name": "WoW",
+   "aliases": [
+    "warcraft",
+    "wow forever",
+    "wow classic",
+    "wow hardcore",
+    "wow midnight",
+    "wow pvp",
+    "wow raid",
+    "#wow"
+   ],
+   "searches": [
+    "World of Warcraft",
+    "WoW Forever streamer",
+    "World of Warcraft news",
+    "WoW raid world first"
+   ],
+   "min_followers": 50000,
+   "target_minutes": 10
+  },
+  {
+   "name": "PoE2",
+   "shorts": true,
+   "from": "2026-12-11",
+   "until": "2027-01-15",
+   "aliases": [
+    "path of exile 2",
+    "poe 2",
+    "poe2",
+    "path of exile ii"
+   ],
+   "searches": [
+    "Path of Exile 2 build guide",
+    "Path of Exile 2 best build",
+    "PoE 2 league starter build"
+   ],
+   "min_followers": 20000,
+   "target_minutes": 10
   }
  ]
 }
