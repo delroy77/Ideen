@@ -39,5 +39,5 @@ Ausgabe in `out/<build-name>/`:
 - [x] Idee gesammelt
 - [x] Konzept ausgearbeitet
 - [x] Erste Bewertung
-- [x] Prototyp (getestet mit pobarchives NbjmJpRk, Witchhunter)
+- [x] Prototyp (mit einem Beispiel-Build getestet)
 - [ ] Bereit für eigenes Repository
