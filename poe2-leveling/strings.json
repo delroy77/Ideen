@@ -1,0 +1,30 @@
+{
+ "de": {
+  "h1": "Levelpfad bis Maps", "lead": "Automatisch erzeugt aus dem Path-of-Building-Build. Baum, Gem-Stufen und Questbelohnungen stammen aus den Daten von Path of Building, Akt-Level und Trials aus der Config.",
+  "source": "Quelle", "lvl": "Level", "points": "Punkte", "level": "Level ca.", "notable": "Notable", "effect": "Wirkung", "path": "Weg dahin",
+  "main": "Hauptskill", "weapon": "Waffe", "asc": "Ascendancy", "total": "Punkte bis zum Ende des Pfads",
+  "routeH": "Route nach Level", "phaseH": "Phase für Phase", "gems": "Gems", "tree": "Passivbaum", "ascShort": "Ascendancy",
+  "treeH": "Skillbaum mit Levelpfad", "treeLead": "Schieberegler auf deine Punktzahl stellen: Gold ist geskillt, Blau gestrichelt kommt als Nächstes. Ziehen zum Verschieben, Mausrad oder +/− zum Zoomen, Node antippen für Details.",
+  "k1": "geskillt", "k2": "kommt noch", "k3": "restlicher Baum", "infoH": "Node antippen", "infoP": "Hier stehen Name, Punktnummer und Wirkung.",
+  "nextH": "Als Nächstes skillen", "more": "noch {n} Punkte", "done": "Pfad komplett", "point": "Punkt", "notroute": "Nicht im Levelpfad",
+  "ascH": "Ascendancy-Reihenfolge", "tableH": "Passivbaum in Reihenfolge", "tableLead": "B = steht so auch im Endgame-Baum. H = Leveling-Hilfe nahe am Start, später umskillen. Level ist ein Richtwert: Punkte = Level − 1 plus Waffenset-Punkte aus Quests (beim Leveln mit einer Waffe wie normale Punkte).",
+  "gearH": "Endgame-Ausrüstung des Builds", "gemNote": "Gem-Stufen hängen am Gebietslevel. Lineage-Supports und Stufe-0-Gems gibt es erst im Endgame oder über die Liga. Mehr Support-Slots gibt es mit Jeweller's Orbs.",
+  "fromArea": "ab Gebietslevel {a}", "endgame": "Endgame / Liga", "fromItem": "vom Item", "support": "Support", "alts": "Bis der Hauptskill verfügbar ist", "spiritH": "Spirit aus Quests",
+  "pobH": "Path of Building Code", "pobP": "Enthält einen Baum pro Akt plus den Original-Endbaum. In PoB: Import/Export Build, Code einfügen, oben im Baum zwischen den Stufen wechseln. Attribut-Nodes abwechselnd Geschick und Stärke, im Spiel nach Bedarf wählen.",
+  "copy": "Code kopieren", "copied": "Kopiert", "selected": "Markiert, Strg+C", "jewel": "Über Jewels (z. B. From Nothing), nicht im Pfad", "trial": "Trial", "err": "Baumdaten konnten nicht geladen werden.", "fit": "Ansicht zurücksetzen", "newSkill": "neuer Skill", "milestone": "Ascendancy und Spirit"
+ },
+ "en": {
+  "h1": "Leveling route to maps", "lead": "Generated from the Path of Building build. Tree, gem tiers and quest rewards come from Path of Building's data; act levels and trials from the config.",
+  "source": "Source", "lvl": "Level", "points": "Points", "level": "Level approx.", "notable": "Notable", "effect": "Effect", "path": "Path",
+  "main": "Main skill", "weapon": "Weapon", "asc": "Ascendancy", "total": "points to the end of the path",
+  "routeH": "Route by level", "phaseH": "Phase by phase", "gems": "Gems", "tree": "Passive tree", "ascShort": "Ascendancy",
+  "treeH": "Passive tree with leveling path", "treeLead": "Set the slider to your point count: gold is allocated, dashed blue comes next. Drag to pan, mouse wheel or +/− to zoom, tap a node for details.",
+  "k1": "allocated", "k2": "still to come", "k3": "rest of the tree", "infoH": "Tap a node", "infoP": "Name, point number and effect show here.",
+  "nextH": "Allocate next", "more": "{n} more points", "done": "Path complete", "point": "Point", "notroute": "Not on the leveling path",
+  "ascH": "Ascendancy order", "tableH": "Passive tree in order", "tableLead": "B = also in the endgame tree. H = leveling helper near the start, respec later. Levels are approximate: points = level − 1 plus weapon set points from quests (used like normal points while leveling with one weapon).",
+  "gearH": "The build's endgame gear", "gemNote": "Gem tiers depend on area level. Lineage supports and tier 0 gems only come in the endgame or from the league. More support slots come from Jeweller's Orbs.",
+  "fromArea": "from area level {a}", "endgame": "Endgame / league", "fromItem": "from item", "support": "Support", "alts": "Until the main skill is available", "spiritH": "Spirit from quests",
+  "pobH": "Path of Building code", "pobP": "Contains one tree per act plus the original endgame tree. In PoB: Import/Export Build, paste the code, switch stages at the top of the tree. Attribute nodes alternate dexterity and strength; pick what you need in game.",
+  "copy": "Copy code", "copied": "Copied", "selected": "Selected, press Ctrl+C", "jewel": "Via jewels (e.g. From Nothing), not on the path", "trial": "Trial", "err": "Could not load the tree data.", "fit": "Reset view", "newSkill": "new skill", "milestone": "Ascendancy and Spirit"
+ }
+}

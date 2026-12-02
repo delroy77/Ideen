@@ -1,0 +1,21 @@
+{
+ "_note": "Campaign data that PoB does not ship. Update after big patches (e.g. 1.0 with 6 acts): act level ranges, trials, uncut gem drop table.",
+ "pob_repo": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src",
+ "acts": [
+  {"name": {"de": "Akt 1", "en": "Act 1"}, "from": 1, "to": 15},
+  {"name": {"de": "Akt 2", "en": "Act 2"}, "from": 15, "to": 32},
+  {"name": {"de": "Akt 3", "en": "Act 3"}, "from": 32, "to": 45},
+  {"name": {"de": "Akt 4", "en": "Act 4"}, "from": 45, "to": 55},
+  {"name": {"de": "Interludes", "en": "Interludes"}, "from": 55, "to": 65},
+  {"name": {"de": "Maps", "en": "Maps"}, "from": 65, "to": 80}
+ ],
+ "trials": [
+  {"level": 23, "de": "Trial of the Sekhemas (Akt 2, ab Gebietslevel 22)", "en": "Trial of the Sekhemas (Act 2, area level 22+)"},
+  {"level": 39, "de": "Trial of Chaos (Akt 3, ab Gebietslevel 39)", "en": "Trial of Chaos (Act 3, area level 39+)"},
+  {"level": 65, "de": "Trial of Chaos mit 10 Trials oder Sekhemas Etage 3", "en": "Trial of Chaos with 10 trials or Sekhemas floor 3"},
+  {"level": 76, "de": "Sekhemas Etage 4 oder geheime Tür im Trial of Chaos", "en": "Sekhemas floor 4 or the secret door in the Trial of Chaos"}
+ ],
+ "uncut_skill_level_by_area": [[1,1],[4,2],[7,3],[11,4],[15,5],[19,6],[23,7],[27,8],[32,9],[37,10],[42,11],[47,12],[53,13],[58,14],[62,15],[66,16],[70,17],[74,18],[78,19],[80,20]],
+ "uncut_support_level_by_area": [[4,1],[16,2],[33,3],[45,4],[55,5]],
+ "uncut_spirit_min_area": 12
+}
