@@ -1,0 +1,103 @@
+{
+ "title": "100+ GOLD PER HOUR\\NON A WARRIOR",
+ "title_seconds": 3.5,
+ "creator": "RaddGG",
+ "layout": {
+  "facecam": [
+   0,
+   755,
+   470,
+   264
+  ],
+  "game": [
+   520,
+   60,
+   760,
+   924
+  ]
+ },
+ "sources": {
+  "s0": {
+   "video": "src/seg_00.mp4",
+   "words": "src/seg_00.words.json"
+  },
+  "s1": {
+   "video": "src/seg_01.mp4",
+   "words": "src/seg_01.words.json"
+  },
+  "s2": {
+   "video": "src/seg_02.mp4",
+   "words": "src/seg_02.words.json"
+  },
+  "s3": {
+   "video": "src/seg_03.mp4",
+   "words": "src/seg_03.words.json"
+  },
+  "s4": {
+   "video": "src/seg_04.mp4",
+   "words": "src/seg_04.words.json"
+  }
+ },
+ "fixes": {
+  "Kangan": "Kungen",
+  "Kangin": "Kungen",
+  "Mahal": "Maw",
+  "2": "2,000",
+  ",000": ""
+ },
+ "clips": [
+  {
+   "src": "s0",
+   "start": 0.0,
+   "end": 5.8,
+   "layout": "full",
+   "center_x": 990
+  },
+  {
+   "src": "s1",
+   "start": 0.0,
+   "end": 8.0,
+   "facecam": [
+    0,
+    768,
+    440,
+    248
+   ]
+  },
+  {
+   "src": "s1",
+   "start": 15.9,
+   "end": 22.6,
+   "facecam": [
+    0,
+    768,
+    440,
+    248
+   ]
+  },
+  {
+   "src": "s3",
+   "start": 3.0,
+   "end": 13.4,
+   "creator": "Kungen",
+   "facecam": [
+    0,
+    757,
+    460,
+    259
+   ]
+  },
+  {
+   "src": "s3",
+   "start": 18.5,
+   "end": 29.95,
+   "creator": "Kungen",
+   "facecam": [
+    0,
+    757,
+    460,
+    259
+   ]
+  }
+ ]
+}

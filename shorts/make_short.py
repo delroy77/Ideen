@@ -9,7 +9,7 @@ Clip fields:
   cues                   [[start, end, "text"], ...] manual subtitles in source time (e.g. translations)
   creator                name shown for 5 s whenever it changes (top-level default, per clip override)
 Top-level "info" (+ info_at, info_seconds, info_y): yellow build box, e.g. from auto/build_info.py.
-Word files come from transcribe.py / tts.py.
+Word files come from transcribe.py / align_tts.py (after tts_kartoffel.py).
 """
 import json, os, re, subprocess, sys
 
@@ -17,6 +17,7 @@ W, H, CAM_H = 1080, 1920, 608
 FIT_H = round(W * 9 / 16)
 MAX_CHARS = 20  # per subtitle line at size ~72
 CREATOR_SECONDS = 5  # creator name tag ("creator" in short.json, per clip overridable)
+MAX_LEN = 59  # seconds; longer Shorts lose the feed (and get blocked when they carry a Content ID claim)
 SUB_Y = {"stack": CAM_H + 170, "full": 1450, "fit": (H + FIT_H) // 2 + 170}
 BAD = re.compile(r"\b(nigga|niggas|fuck\w*|motherfuck\w*|shit\w*|bitch\w*)\b", re.I)
 
@@ -133,8 +134,8 @@ def video_chain(c, n, i, lay):
                 f"[v{i}a]scale=-2:{H},crop={W}:{H},boxblur=25:2,eq=brightness=-0.15[bg{i}];"
                 f"[v{i}b]scale={W}:{FIT_H}[fg{i}];"
                 f"[bg{i}][fg{i}]overlay=0:{(H - FIT_H) // 2},setsar=1[s{i}];")
-    fx, fy, fw, fh = lay["facecam"]
-    gx, gy, gw, gh = lay["game"]
+    fx, fy, fw, fh = c.get("facecam", lay["facecam"])  # per-clip override when the streamer's cam moves
+    gx, gy, gw, gh = c.get("game", lay["game"])
     return (f"{trim},split[v{i}a][v{i}b];"
             f"[v{i}a]crop={fw}:{fh}:{fx}:{fy},scale={W}:{CAM_H}[cam{i}];"
             f"[v{i}b]crop={gw}:{gh}:{gx}:{gy},scale={W}:{H - CAM_H}[game{i}];"
@@ -163,6 +164,13 @@ def main(folder):
         else:
             clip_words.append([x for x in src_words.get(c["src"], [])
                                if c["start"] - 0.05 <= x[0] < c["end"]])
+    # Shorts rules learned from 004 (1:26, letterboxed -> 4 views): stay under a minute, fill the screen.
+    total = sum(c["end"] - c["start"] for c in cfg["clips"])
+    if total > MAX_LEN and not cfg.get("allow_long"):
+        sys.exit(f"short is {total:.1f}s - max {MAX_LEN}s (cut clips, or set allow_long only for non-feed videos)")
+    fit = [i for i, c in enumerate(cfg["clips"]) if c.get("layout") == "fit"]
+    if fit and not cfg.get("allow_fit"):
+        sys.exit(f"clips {fit} use the letterboxed 'fit' layout - use stack or full (center_x) instead")
     open("subs.ass", "w", encoding="utf-8").write(build_ass(cfg, clip_words))
 
     args, parts = ["ffmpeg", "-y", "-v", "error"], []

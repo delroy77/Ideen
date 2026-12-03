@@ -52,6 +52,12 @@ for vid, d in infos.items():
     text = f"{d['title']} {' '.join(d.get('tags') or [])}".lower()
     hit = [p for p in prios if any(a.lower() in text for a in p["aliases"])]
     min_f = min([cfg["min_followers"]] + [p.get("min_followers", cfg["min_followers"]) for p in hit])
+    who = f"{d.get('channel')} {d.get('uploader')} {d.get('uploader_id')} {d['title']}".lower()
+    if any(re.search(rf"\b{re.escape(b)}\b", who) for b in cfg.get("blocked", []) + cfg.get("blocked_shorts", [])):  # creators the user never wants (whole words, so "speed" skips "speedrun")
+        continue
+    paused = [k for k, c in cfg.get("cooldown", {}).items() if c["until"] >= today]  # set by perf.py after a flop
+    if any(re.search(rf"\b{re.escape(k)}\b", f"{who} {(ch or {}).get('creator', '')}".lower()) for k in paused):
+        continue
     if (d.get("live_status") in ("is_live", "is_upcoming") or age_h > cfg["max_age_days"] * 24
             or (d.get("duration") or 0) < cfg["min_minutes"] * 60
             or (ch is None and (d.get("channel_follower_count") or 0) < min_f)

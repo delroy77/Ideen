@@ -1,0 +1,75 @@
+{
+ "title": "ARE THOSE PIGS\\NEATING DONNIE?!",
+ "title_seconds": 3.5,
+ "creator": "TimTheTatman",
+ "layout": {
+  "facecam": [
+   40,
+   40,
+   440,
+   248
+  ],
+  "game": [
+   515,
+   0,
+   889,
+   1080
+  ]
+ },
+ "sources": {
+  "s0": {
+   "video": "src/seg_00.mp4",
+   "words": "src/seg_00.words.json"
+  },
+  "s1": {
+   "video": "src/seg_01.mp4",
+   "words": "src/seg_01.words.json"
+  }
+ },
+ "fixes": {
+  "07.": "oh.",
+  "Laurie": "Lori"
+ },
+ "clips": [
+  {
+   "src": "s0",
+   "start": 34.3,
+   "end": 36.6,
+   "orig": [
+    888,
+    926
+   ],
+   "layout": "full",
+   "center_x": 1000
+  },
+  {
+   "src": "s0",
+   "start": 13.4,
+   "end": 34.25,
+   "orig": [
+    888,
+    926
+   ]
+  },
+  {
+   "src": "s1",
+   "start": 13.0,
+   "end": 18.1,
+   "orig": [
+    1362,
+    1396
+   ]
+  },
+  {
+   "src": "s1",
+   "start": 18.2,
+   "end": 21.5,
+   "orig": [
+    1362,
+    1396
+   ],
+   "layout": "full",
+   "center_x": 1150
+  }
+ ]
+}

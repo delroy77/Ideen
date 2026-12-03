@@ -1,0 +1,82 @@
+{
+ "title": "HASAN MEETS THE REAL\\NMANDY FROM GTA 6",
+ "title_seconds": 3.5,
+ "creator": "HasanAbi",
+ "layout": {
+  "facecam": [
+   0,
+   0,
+   480,
+   270
+  ],
+  "game": [
+   480,
+   0,
+   960,
+   1080
+  ]
+ },
+ "sources": {
+  "s0": {
+   "video": "src/seg_00.mp4",
+   "words": "src/seg_00.words.json"
+  },
+  "s1": {
+   "video": "src/seg_01.mp4",
+   "words": "src/seg_01.words.json"
+  }
+ },
+ "fixes": {},
+ "clips": [
+  {
+   "src": "s0",
+   "start": 4.8,
+   "end": 10.4,
+   "layout": "fit",
+   "orig": [
+    58.0,
+    100.0
+   ]
+  },
+  {
+   "src": "s0",
+   "start": 18.7,
+   "end": 28.7,
+   "layout": "fit",
+   "orig": [
+    58.0,
+    100.0
+   ]
+  },
+  {
+   "src": "s0",
+   "start": 30.7,
+   "end": 40.5,
+   "layout": "fit",
+   "orig": [
+    58.0,
+    100.0
+   ]
+  },
+  {
+   "src": "s1",
+   "start": 0.0,
+   "end": 11.3,
+   "layout": "fit",
+   "orig": [
+    566.0,
+    616.0
+   ]
+  },
+  {
+   "src": "s1",
+   "start": 11.3,
+   "end": 18.3,
+   "layout": "fit",
+   "orig": [
+    566.0,
+    616.0
+   ]
+  }
+ ]
+}

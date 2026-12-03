@@ -1,0 +1,102 @@
+{
+ "title": "JACKSEPTICEYE USES 100%\\NOF HIS BRAIN",
+ "title_seconds": 3.5,
+ "creator": "Jacksepticeye",
+ "layout": {
+  "facecam": [
+   0,
+   82,
+   622,
+   350
+  ],
+  "game": [
+   480,
+   0,
+   960,
+   1080
+  ]
+ },
+ "sources": {
+  "s0": {
+   "video": "src/seg_00.mp4",
+   "words": "src/seg_00.words.json"
+  },
+  "s1": {
+   "video": "src/seg_01.mp4",
+   "words": "src/seg_01.words.json"
+  },
+  "s2": {
+   "video": "src/seg_02.mp4",
+   "words": "src/seg_02.words.json"
+  }
+ },
+ "fixes": {
+  "thing": "",
+  "good": "God?"
+ },
+ "clips": [
+  {
+   "src": "s0",
+   "start": 26.5,
+   "end": 34.0,
+   "orig": [
+    6466,
+    6500
+   ]
+  },
+  {
+   "src": "s1",
+   "start": 0.0,
+   "end": 10.8,
+   "orig": [
+    6500,
+    6530
+   ]
+  },
+  {
+   "src": "s1",
+   "start": 21.8,
+   "end": 26.5,
+   "orig": [
+    6500,
+    6530
+   ]
+  },
+  {
+   "src": "s2",
+   "start": 9.0,
+   "end": 14.7,
+   "orig": [
+    6530,
+    6562
+   ]
+  },
+  {
+   "src": "s2",
+   "start": 16.4,
+   "end": 21.7,
+   "orig": [
+    6530,
+    6562
+   ]
+  },
+  {
+   "src": "s2",
+   "start": 22.0,
+   "end": 27.8,
+   "orig": [
+    6530,
+    6562
+   ]
+  },
+  {
+   "src": "s2",
+   "start": 28.2,
+   "end": 32.3,
+   "orig": [
+    6530,
+    6562
+   ]
+  }
+ ]
+}

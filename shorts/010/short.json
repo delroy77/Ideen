@@ -1,0 +1,58 @@
+{
+ "title": "HE TOOK THE PIC...\\NTHEN MURDERED HIM",
+ "title_seconds": 3.5,
+ "creator": "Jynxzi",
+ "layout": {
+  "facecam": [
+   0,
+   640,
+   700,
+   394
+  ],
+  "game": [
+   600,
+   0,
+   889,
+   1080
+  ]
+ },
+ "sources": {
+  "s0": {
+   "video": "src/seg_00.mp4",
+   "words": "src/seg_00.words.json"
+  }
+ },
+ "fixes": {
+  "Jinxie": "Jynxzi",
+  "give me up": "get me up"
+ },
+ "clips": [
+  {
+   "src": "s0",
+   "start": 29.9,
+   "end": 34.2,
+   "orig": [
+    1250,
+    1314
+   ]
+  },
+  {
+   "src": "s0",
+   "start": 3.0,
+   "end": 29.9,
+   "orig": [
+    1250,
+    1314
+   ]
+  },
+  {
+   "src": "s0",
+   "start": 34.2,
+   "end": 55.7,
+   "orig": [
+    1250,
+    1314
+   ]
+  }
+ ]
+}

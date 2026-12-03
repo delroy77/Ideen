@@ -28,7 +28,7 @@ Mit wenig Handarbeit regelmäßig Shorts produzieren (YouTube Shorts, TikTok, Re
 - `cut.py`: nur die gewählten Ausschnitte laden, transkribieren, `short.json` anlegen
 - `shortqueue.py`: Status der Shorts (draft → ready → posted)
 - `compile_week.py`: Wochen-Compilation in 16:9
-- `DAILY.md` / `WEEKLY.md`: Ablauf der geplanten Claude-Aufgaben (täglich 17:00 posten + Puffer füllen, sonntags 19:00 Compilation)
+- `DAILY.md` / `WEEKLY.md`: Ablauf der geplanten Claude-Aufgaben (täglich 08:00 öffentlich + Puffer füllen, sonntags 19:00 Compilation)
 - Creator-Name wird 5 s eingeblendet (`creator` in `short.json`)
 
 ## Prototypen

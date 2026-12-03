@@ -1,0 +1,71 @@
+{
+ "title": "100 GOLD PER HOUR\\NIN WOW FOREVER",
+ "title_seconds": 3.5,
+ "creator": "Frostadamus",
+ "layout": {
+  "facecam": [
+   0,
+   770,
+   405,
+   228
+  ],
+  "game": [
+   880,
+   0,
+   880,
+   1080
+  ]
+ },
+ "sources": {
+  "s0": {
+   "video": "src/seg_00.mp4",
+   "words": "src/seg_00.words.json"
+  },
+  "s1": {
+   "video": "src/seg_01.mp4",
+   "words": "src/seg_01.words.json"
+  },
+  "s2": {
+   "video": "src/seg_02.mp4",
+   "words": "src/seg_02.words.json"
+  }
+ },
+ "fixes": {
+  "involved": "in WoW"
+ },
+ "clips": [
+  {
+   "src": "s0",
+   "start": 0.0,
+   "end": 10.3,
+   "facecam": [
+    1383,
+    690,
+    537,
+    302
+   ],
+   "game": [
+    380,
+    0,
+    880,
+    1080
+   ]
+  },
+  {
+   "src": "s1",
+   "start": 2.2,
+   "end": 14.75,
+   "game": [
+    520,
+    0,
+    880,
+    1080
+   ]
+  },
+  {
+   "src": "s2",
+   "start": 2.05,
+   "end": 26.75
+  }
+ ]
+}

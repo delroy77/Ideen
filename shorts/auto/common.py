@@ -13,7 +13,9 @@ def load(path, default=None):
 
 
 def save(path, data):
-    json.dump(data, open(path, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    with open(path + ".tmp", "w", encoding="utf-8") as f:  # tmp + replace: a crash never leaves half a meta.json
+        json.dump(data, f, indent=1, ensure_ascii=False)
+    os.replace(path + ".tmp", path)
 
 
 def shorts():

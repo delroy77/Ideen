@@ -1,0 +1,100 @@
+{
+ "target": 615,
+ "intro": {
+  "text": "11 GOLD FARMS\\NTHAT WORK RIGHT NOW\\N{\\fs60}WOW FOREVER",
+  "dur": 6
+ },
+ "outro": {
+  "text": "SUBSCRIBE\\N{\\fs60}for more WoW Forever"
+ },
+ "segments": [
+  {
+   "id": "yEzJNfQ5-8Q",
+   "start": 78.0,
+   "end": 139.0,
+   "farm": "EPL NOXIOUS GLADE GRIND",
+   "detail": "86–100g/h · any class · lvl 60 · Arcane Crystals & chests",
+   "creator": "Frostadamus"
+  },
+  {
+   "id": "Iz-zkvCJrB0",
+   "start": 4.1,
+   "end": 54.0,
+   "farm": "MARAUDON SOLO PRINCESS RUNS",
+   "detail": "50–60g/h · warrior · lvl 60 · vendor everything",
+   "creator": "ATD"
+  },
+  {
+   "id": "3RRlGN5juyE",
+   "start": 0.0,
+   "end": 42.0,
+   "farm": "DIRE MAUL EAST CHESTS & BOOKS",
+   "detail": "~70g/h · rogue · lvl 60",
+   "creator": "Rogue's Diary"
+  },
+  {
+   "id": "mI0wQ7G0NQw",
+   "start": 344.2,
+   "end": 425.4,
+   "farm": "MOUNT HYJAL HERB & MINING LAPS",
+   "detail": "70g+/h · herbalism / mining · Lotus Claw enchant",
+   "creator": "Solheim Gaming"
+  },
+  {
+   "id": "mI0wQ7G0NQw",
+   "start": 756.4,
+   "end": 822.6,
+   "farm": "FELWOOD ELEMENTALS & SATYRS",
+   "detail": "any class · lvl 52+ · Water, Fire, Felcloth",
+   "creator": "Solheim Gaming"
+  },
+  {
+   "id": "QErN32f9bG4",
+   "start": 63.8,
+   "end": 123.8,
+   "farm": "WINTERSPRING HIGHBORNE",
+   "detail": "any class · Icy Chill formula & runecloth",
+   "creator": "Studen Albatroz"
+  },
+  {
+   "id": "ODrw5N-U7ZY",
+   "start": 70.3,
+   "end": 123.1,
+   "farm": "SILITHUS DESERT RUMBLERS",
+   "detail": "any class · Essence of Earth",
+   "creator": "Studen Albatroz"
+  },
+  {
+   "id": "EPQ3quw3Jh0",
+   "start": 409.5,
+   "end": 460.3,
+   "farm": "EPL PLAGUE BATS",
+   "detail": "any class · lvl 53+ · vendor items & bat pelts",
+   "creator": "Studen Albatroz"
+  },
+  {
+   "id": "ab7Clbt3YHk",
+   "start": 318.7,
+   "end": 352.0,
+   "farm": "WPL SPIDERS · IRONWEB SILK",
+   "detail": "any class · lvl 52+ · silk & bear leather",
+   "creator": "GuideMMO"
+  },
+  {
+   "id": "_RJwVjmSYQY",
+   "start": 212.0,
+   "end": 258.6,
+   "farm": "GHOST MUSHROOMS",
+   "detail": "herbalism 245 · Hinterlands caves & Maraudon",
+   "creator": "Mudbucket"
+  },
+  {
+   "id": "FZ0oSewjQis",
+   "start": 10.0,
+   "end": 59.3,
+   "farm": "TANARIS POOL FISHING",
+   "detail": "fishing 310 · Mithril-Bound Trunks · ~40g/h",
+   "creator": "Kaghoegaming"
+  }
+ ]
+}

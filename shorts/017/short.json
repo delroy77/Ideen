@@ -1,0 +1,25 @@
+{
+ "title": "8 HOURS OF FISHING\\NHOW MUCH GOLD?",
+ "title_seconds": 3.5,
+ "creator": "Venruki",
+ "layout": {
+  "facecam": [0, 604, 520, 292],
+  "game": [520, 0, 880, 1080]
+ },
+ "sources": {
+  "s0": {"video": "src/seg_00.mp4", "words": "src/seg_00.words.json"},
+  "s1": {"video": "src/seg_01.mp4", "words": "src/seg_01.words.json"},
+  "s2": {"video": "src/seg_02.mp4", "words": "src/seg_02.words.json"},
+  "s3": {"video": "src/seg_03.mp4", "words": "src/seg_03.words.json"},
+  "s4": {"video": "src/seg_04.mp4", "words": "src/seg_04.words.json"}
+ },
+ "fixes": {"$0": "zero dollars", "shit": "sh*t"},
+ "clips": [
+  {"src": "s0", "start": 9.15, "end": 21.2},
+  {"src": "s1", "start": 4.4, "end": 14.6, "game": [250, 0, 880, 1080]},
+  {"src": "s2", "start": 15.0, "end": 19.5, "game": [960, 0, 880, 1080]},
+  {"src": "s3", "start": 8.2, "end": 11.0, "game": [0, 0, 880, 1080]},
+  {"src": "s3", "start": 14.7, "end": 26.4, "game": [0, 0, 880, 1080]},
+  {"src": "s4", "start": 10.7, "end": 15.4, "layout": "full", "center_x": 940}
+ ]
+}

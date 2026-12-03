@@ -1,5 +1,5 @@
 {
- "_note": "channels = big English streamers (plus WoW/PoE specialists); pinned_games always count as trending; trending_games refreshed weekly (WEEKLY.md); priority_games get a big boost in their date range",
+ "_note": "channels = big English streamers (plus WoW/PoE specialists); pinned_games always count as trending; trending_games refreshed weekly (WEEKLY.md); priority_games get a big boost in their date range; blocked = creators never to use (matched against channel, uploader and title, case-insensitive, whole words); cooldown = creators paused by perf.py after a flop (until date); rotation = game of the buffered days (since 2026-12-03 only WoW Forever) + fresh = games posted only as same-day news for the next morning (GTA 6, clip <= max_age_h old), never pre-built; hashtags = tag sets for shortqueue.py tags (streamer + game + extra_tags + base, ~12 total); blocked_shorts = creators never used in shorts (still allowed in long videos)",
  "max_age_days": 3,
  "min_minutes": 8,
  "per_channel": 3,
@@ -50,6 +50,7 @@
  ],
  "trending_games": [
   "GTA 6",
+  "World of Warcraft",
   "Fortnite",
   "Minecraft",
   "Roblox",
@@ -61,16 +62,6 @@
    "creator": "Kai Cenat",
    "hashtag": "KaiCenat",
    "url": "https://www.youtube.com/@KaiCenat/videos"
-  },
-  {
-   "creator": "IShowSpeed",
-   "hashtag": "IShowSpeed",
-   "url": "https://www.youtube.com/@IShowSpeed/videos"
-  },
-  {
-   "creator": "xQc",
-   "hashtag": "xQc",
-   "url": "https://www.youtube.com/@xQcOW/videos"
   },
   {
    "creator": "Jynxzi",
@@ -118,11 +109,6 @@
    "url": "https://www.youtube.com/@DougDoug/videos"
   },
   {
-   "creator": "TimTheTatman",
-   "hashtag": "TimTheTatman",
-   "url": "https://www.youtube.com/@timthetatman/videos"
-  },
-  {
    "creator": "shroud",
    "hashtag": "shroud",
    "url": "https://www.youtube.com/@shroud/videos"
@@ -166,11 +152,6 @@
    "creator": "summit1g",
    "hashtag": "summit1g",
    "url": "https://www.youtube.com/@summit1g/videos"
-  },
-  {
-   "creator": "HasanAbi",
-   "hashtag": "HasanAbi",
-   "url": "https://www.youtube.com/@HasanAbi/videos"
   },
   {
    "creator": "DrDisRespect",
@@ -236,6 +217,171 @@
    "creator": "Ruetoo",
    "hashtag": "Ruetoo",
    "url": "https://www.youtube.com/@Ruetoo0023/videos"
+  },
+  {
+   "creator": "TheBurntPeanut",
+   "hashtag": "TheBurntPeanut",
+   "url": "https://www.youtube.com/@TheBurntPeanut/videos"
+  },
+  {
+   "creator": "Joe Bartolozzi",
+   "hashtag": "JoeBartolozzi",
+   "url": "https://www.youtube.com/@JoeBartolozzi/videos"
+  },
+  {
+   "creator": "Stable Ronaldo",
+   "hashtag": "StableRonaldo",
+   "url": "https://www.youtube.com/@StableRonaldoYT/videos"
+  },
+  {
+   "creator": "YourRAGE",
+   "hashtag": "YourRAGE",
+   "url": "https://www.youtube.com/@yourragegaming/videos"
+  },
+  {
+   "creator": "Emiru",
+   "hashtag": "Emiru",
+   "url": "https://www.youtube.com/@emiru/videos"
+  },
+  {
+   "creator": "Northernlion",
+   "hashtag": "Northernlion",
+   "url": "https://www.youtube.com/@Northernlion/videos"
+  },
+  {
+   "creator": "Quackity",
+   "hashtag": "Quackity",
+   "url": "https://www.youtube.com/@Quackity/videos"
+  },
+  {
+   "creator": "NICKMERCS",
+   "hashtag": "NICKMERCS",
+   "url": "https://www.youtube.com/@NICKMERCS/videos"
+  },
+  {
+   "creator": "Clix",
+   "hashtag": "Clix",
+   "url": "https://www.youtube.com/@Clix/videos"
+  },
+  {
+   "creator": "DarkViperAU",
+   "hashtag": "DarkViperAU",
+   "url": "https://www.youtube.com/@DarkViperAU/videos"
+  },
+  {
+   "creator": "Maximilian Dood",
+   "hashtag": "MaximilianDood",
+   "url": "https://www.youtube.com/@Maximilian_DOOD/videos"
+  },
+  {
+   "creator": "ohnePixel",
+   "hashtag": "ohnePixel",
+   "url": "https://www.youtube.com/@ohnepixel/videos"
+  },
+  {
+   "creator": "Vinesauce",
+   "hashtag": "Vinesauce",
+   "url": "https://www.youtube.com/@vinesauce/videos"
+  },
+  {
+   "creator": "BruceDropEmOff",
+   "hashtag": "BruceDropEmOff",
+   "url": "https://www.youtube.com/@BruceDropEmOff/videos"
+  },
+  {
+   "creator": "tarik",
+   "hashtag": "tarik",
+   "url": "https://www.youtube.com/@tarik/videos"
+  },
+  {
+   "creator": "Jerma985",
+   "hashtag": "Jerma985",
+   "url": "https://www.youtube.com/@Jerma985/videos"
+  },
+  {
+   "creator": "Atrioc",
+   "hashtag": "Atrioc",
+   "url": "https://www.youtube.com/@Atrioc/videos"
+  },
+  {
+   "creator": "Caedrel",
+   "hashtag": "Caedrel",
+   "url": "https://www.youtube.com/@Caedrel/videos"
+  },
+  {
+   "creator": "QTCinderella",
+   "hashtag": "QTCinderella",
+   "url": "https://www.youtube.com/@QTCinderella/videos"
+  },
+  {
+   "creator": "CohhCarnage",
+   "hashtag": "CohhCarnage",
+   "url": "https://www.youtube.com/@CohhCarnage/videos"
+  },
+  {
+   "creator": "Esfand",
+   "hashtag": "Esfand",
+   "url": "https://www.youtube.com/@EsfandTV/videos"
   }
+ ],
+ "blocked": [
+  "hasanabi",
+  "hasan piker",
+  "hasan",
+  "ishowspeed",
+  "i show speed",
+  "speed",
+  "xqc",
+  "xqcow",
+  "timthetatman",
+  "tim the tatman",
+  "tatman"
+ ],
+ "cooldown": {},
+ "rotation": {
+  "anchor": "2026-11-29",
+  "games": [
+   "WoW Forever"
+  ],
+  "fresh": {
+   "games": [
+    "GTA 6"
+   ],
+   "max_age_h": 24
+  }
+ },
+ "hashtags": {
+  "base": [
+   "Reaction",
+   "Shorts",
+   "Gaming",
+   "Twitch",
+   "StreamerMoments"
+  ],
+  "games": {
+   "WoW Forever": [
+    "WoWForever",
+    "WorldOfWarcraft",
+    "WoW",
+    "WoWClassic",
+    "MMORPG"
+   ],
+   "GTA 6": [
+    "GTA6",
+    "GTAVI",
+    "GrandTheftAuto",
+    "RockstarGames"
+   ],
+   "Path of Exile 2": [
+    "PathOfExile2",
+    "PoE2",
+    "PathOfExile",
+    "ARPG"
+   ]
+  }
+ },
+ "blocked_shorts": [
+  "studen albatroz",
+  "studenalbatroz"
  ]
 }

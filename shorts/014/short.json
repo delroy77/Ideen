@@ -1,0 +1,130 @@
+{
+ "title": "1% EPIC DROP ON\\NHIS FIRST RUN",
+ "title_seconds": 3.5,
+ "creator": "Pikaboo",
+ "layout": {
+  "facecam": [
+   0,
+   610,
+   440,
+   325
+  ],
+  "game": [
+   520,
+   0,
+   880,
+   1080
+  ]
+ },
+ "sources": {
+  "s0": {
+   "video": "src/seg_00.mp4",
+   "words": "src/seg_00.words.json"
+  },
+  "s1": {
+   "video": "src/seg_01.mp4",
+   "words": "src/seg_01.words.json"
+  },
+  "s2": {
+   "video": "src/seg_02.mp4",
+   "words": "src/seg_02.words.json"
+  }
+ },
+ "fixes": {
+  "Bell": "Fel",
+  "fell": "Fel",
+  "Fell": "Fel",
+  "striker": "Striker",
+  "Dao": "Dal'Rend's",
+  "Ren's": "",
+  "fuckers": "f*ckers",
+  "fucking": "f*cking",
+  "shit": "sh*t"
+ },
+ "clips": [
+  {
+   "src": "s0",
+   "start": 13.9,
+   "end": 14.2
+  },
+  {
+   "src": "s0",
+   "start": 14.2,
+   "end": 16.1,
+   "layout": "full",
+   "center_x": 480
+  },
+  {
+   "src": "s0",
+   "start": 16.1,
+   "end": 18.4,
+   "layout": "full",
+   "center_x": 600
+  },
+  {
+   "src": "s0",
+   "start": 18.4,
+   "end": 19.87
+  },
+  {
+   "src": "s0",
+   "start": 19.87,
+   "end": 24.5,
+   "layout": "full",
+   "center_x": 820
+  },
+  {
+   "src": "s0",
+   "start": 24.5,
+   "end": 29.4
+  },
+  {
+   "src": "s1",
+   "start": 14.3,
+   "end": 15.6,
+   "layout": "full",
+   "center_x": 800
+  },
+  {
+   "src": "s1",
+   "start": 15.6,
+   "end": 18.97
+  },
+  {
+   "src": "s1",
+   "start": 18.97,
+   "end": 26.47,
+   "layout": "full",
+   "center_x": 760
+  },
+  {
+   "src": "s1",
+   "start": 26.47,
+   "end": 27.8
+  },
+  {
+   "src": "s2",
+   "start": 4.8,
+   "end": 8.57
+  },
+  {
+   "src": "s2",
+   "start": 8.57,
+   "end": 14.9,
+   "layout": "full",
+   "center_x": 600
+  },
+  {
+   "src": "s2",
+   "start": 14.9,
+   "end": 19.7
+  },
+  {
+   "src": "s2",
+   "start": 19.7,
+   "end": 21.0,
+   "layout": "full",
+   "center_x": 1100
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "title": "EVERY PROFESSION IS\\NUSELESS IN WOW FOREVER",
+ "title_seconds": 3.5,
+ "creator": "Sodapoppin",
+ "layout": {
+  "facecam": [
+   0,
+   635,
+   505,
+   285
+  ],
+  "game": [
+   520,
+   0,
+   880,
+   1080
+  ]
+ },
+ "sources": {
+  "s0": {
+   "video": "src/seg_00.mp4",
+   "words": "src/seg_00.words.json"
+  },
+  "s1": {
+   "video": "src/seg_01.mp4",
+   "words": "src/seg_01.words.json"
+  }
+ },
+ "fixes": {
+  "fuck": "f*ck",
+  "Fuck": "F*ck",
+  "fucking": "f*cking",
+  "shit": "sh*t",
+  "f**k": "f*ck",
+  "MinMac's": "min-max",
+  "Selfish": "selfish",
+  "Except": "except"
+ },
+ "clips": [
+  {
+   "src": "s0",
+   "start": 15.5,
+   "end": 19.6
+  },
+  {
+   "src": "s0",
+   "start": 8.0,
+   "end": 15.4
+  },
+  {
+   "src": "s0",
+   "start": 20.9,
+   "end": 39.8
+  },
+  {
+   "src": "s1",
+   "start": 1.3,
+   "end": 13.5
+  }
+ ]
+}

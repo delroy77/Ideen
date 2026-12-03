@@ -1,0 +1,28 @@
+{
+ "title": "50 GOLD AN HOUR\\NJUST FISHING",
+ "title_seconds": 3.5,
+ "creator": "Grapemint",
+ "layout": "full",
+ "center_x": 960,
+ "sources": {
+  "s0": {"video": "src/seg_00.mp4", "words": "src/seg_00.words.json"},
+  "s1": {"video": "src/seg_01.mp4", "words": "src/seg_01.words.json"},
+  "s2": {"video": "src/seg_02.mp4", "words": "src/seg_02.words.json"},
+  "s3": {"video": "src/seg_03.mp4", "words": "src/seg_03.words.json"},
+  "s4": {"video": "src/seg_04.mp4", "words": "src/seg_04.words.json"}
+ },
+ "fixes": {"Rackage": "wreckage", "trade": "trait", "Nike": "Nike"},
+ "clips": [
+  {"src": "s0", "start": 3.6, "end": 7.1, "layout": "full", "center_x": 960},
+  {"src": "s0", "start": 11.5, "end": 15.35, "layout": "full", "center_x": 960},
+  {"src": "s1", "start": 4.75, "end": 7.65, "layout": "full", "center_x": 960},
+  {"src": "s1", "start": 10.85, "end": 15.9, "layout": "full", "center_x": 960},
+  {"src": "s1", "start": 16.55, "end": 27.95, "layout": "full", "center_x": 1630},
+  {"src": "s2", "start": 3.85, "end": 10.75, "layout": "full", "center_x": 980},
+  {"src": "s2", "start": 24.6, "end": 27.75, "layout": "full", "center_x": 980},
+  {"src": "s3", "start": 14.65, "end": 20.05, "layout": "full", "center_x": 305},
+  {"src": "s3", "start": 32.7, "end": 38.25, "layout": "full", "center_x": 960},
+  {"src": "s4", "start": 8.35, "end": 12.35, "layout": "full", "center_x": 960},
+  {"src": "s4", "start": 15.9, "end": 17.75, "layout": "full", "center_x": 960}
+ ]
+}

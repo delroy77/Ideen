@@ -1,0 +1,53 @@
+{
+ "title": "\"BEST DRIVER IN GTA\"\\NREGISTERS HIS CAR",
+ "title_seconds": 3.5,
+ "creator": "DrDisrespect",
+ "layout": {
+  "facecam": [
+   1240,
+   700,
+   460,
+   340
+  ],
+  "game": [
+   350,
+   0,
+   880,
+   1080
+  ]
+ },
+ "sources": {
+  "s0": {
+   "video": "src/seg_00.mp4",
+   "words": "src/seg_00.words.json"
+  },
+  "s1": {
+   "video": "src/seg_01.mp4",
+   "words": "src/seg_01.words.json"
+  }
+ },
+ "fixes": {
+  "fuck": "f*ck",
+  "Fuck": "F*ck",
+  "fucking": "f*cking",
+  "shit": "sh*t",
+  "f**k": "f*ck"
+ },
+ "clips": [
+  {
+   "src": "s1",
+   "start": 58.6,
+   "end": 60.6
+  },
+  {
+   "src": "s1",
+   "start": 22.6,
+   "end": 28.8
+  },
+  {
+   "src": "s1",
+   "start": 38.5,
+   "end": 61.0
+  }
+ ]
+}

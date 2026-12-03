@@ -1,0 +1,204 @@
+{
+ "target": 800,
+ "intro": {
+  "text": "LEVEL 60\\NNOW WHAT?\\N{\\fs60}WOW FOREVER ENDGAME CHECKLIST",
+  "dur": 6
+ },
+ "outro": {
+  "text": "SUBSCRIBE\\N{\\fs60}for more WoW Forever"
+ },
+ "segments": [
+  {
+   "id": "WIBgkMPr-54",
+   "farm": "DING! LEVEL 60",
+   "detail": "Xaryu hits max level",
+   "creator": "Xaryu",
+   "start": 2225.77,
+   "end": 2281.27
+  },
+  {
+   "id": "iDfOHBuptLU",
+   "farm": "SO... NOW WHAT?",
+   "detail": "the level 60 checklist",
+   "creator": "Mobalytics",
+   "start": 0,
+   "end": 18.85
+  },
+  {
+   "id": "Pu6sNC0ZJx4",
+   "farm": "1 · CLEAN UP & RESPEC LEGACY POINTS",
+   "detail": "endgame UI · legacy points to rep / honor / gold",
+   "creator": "Kargoz",
+   "start": 46.95,
+   "end": 116.25
+  },
+  {
+   "id": "Pu6sNC0ZJx4",
+   "farm": "2 · GUARANTEED QUEST REWARDS",
+   "detail": "BRD · LBRS/UBRS · Scholomance · Sunken Temple",
+   "creator": "Kargoz",
+   "start": 115.65,
+   "end": 166.14
+  },
+  {
+   "id": "eukApZy6sBQ",
+   "farm": "3 · DUNGEON WEEKLY IN BOOTY BAY",
+   "detail": "up to 100 gold every week",
+   "creator": "Sardaco",
+   "start": 16.05,
+   "end": 42.25
+  },
+  {
+   "id": "eukApZy6sBQ",
+   "farm": "3 · TARNISHED UNDERMINE REELS",
+   "detail": "50 / 75 / 100 / 125 reels → vendor gear",
+   "creator": "Sardaco",
+   "start": 148.04,
+   "end": 168.04
+  },
+  {
+   "id": "eukApZy6sBQ",
+   "farm": "4 · PRE-BIS & HIT CAP",
+   "detail": "1–3 options per slot · 8% hit",
+   "creator": "Sardaco",
+   "start": 41.65,
+   "end": 114.65
+  },
+  {
+   "id": "unPDx03vAs4",
+   "farm": "5 · IS TIER 0.5 WORTH IT?",
+   "detail": "the full Soulforge set, tested",
+   "creator": "Frostadamus",
+   "start": 4.75,
+   "end": 35.25
+  },
+  {
+   "id": "unPDx03vAs4",
+   "farm": "5 · TIER 0.5 COST",
+   "detail": "600–800 gold",
+   "creator": "Frostadamus",
+   "start": 244.64,
+   "end": 288.94
+  },
+  {
+   "id": "unPDx03vAs4",
+   "farm": "5 · THE REAL COST: TIME",
+   "detail": "30 UBRS runs for one drop",
+   "creator": "Frostadamus",
+   "start": 295.34,
+   "end": 336.84
+  },
+  {
+   "id": "Pu6sNC0ZJx4",
+   "farm": "5 · THE COUNTERPOINT",
+   "detail": "maybe not your raid gear",
+   "creator": "Kargoz",
+   "start": 167.24,
+   "end": 191.04
+  },
+  {
+   "id": "gsp8DRiO9IA",
+   "farm": "6 · FREE PRE-BIS FROM PVP",
+   "detail": "level 55 honor set · no rank needed",
+   "creator": "hammerdance",
+   "start": 63.85,
+   "end": 97.05
+  },
+  {
+   "id": "gsp8DRiO9IA",
+   "farm": "6 · FREE PRE-BIS FROM PVP",
+   "detail": "honor + marks instead of gold",
+   "creator": "hammerdance",
+   "start": 169.34,
+   "end": 183.04
+  },
+  {
+   "id": "Pu6sNC0ZJx4",
+   "farm": "7 · GRIND ALTERAC VALLEY",
+   "detail": "weapons · shield · Don Julio's Band",
+   "creator": "Kargoz",
+   "start": 239.74,
+   "end": 286.74
+  },
+  {
+   "id": "Pu6sNC0ZJx4",
+   "farm": "7 · AV EXALTED IN 2–3 DAYS",
+   "detail": "3–5 minute games",
+   "creator": "Kargoz",
+   "start": 468.14,
+   "end": 481.55
+  },
+  {
+   "id": "iDfOHBuptLU",
+   "farm": "8 · ONYXIA ATTUNEMENT",
+   "detail": "raid opens December 9",
+   "creator": "Mobalytics",
+   "start": 385.44,
+   "end": 399.55
+  },
+  {
+   "id": "eukApZy6sBQ",
+   "farm": "8 · ONYXIA ATTUNEMENT",
+   "detail": "Alliance: Burning Steppes · Horde: Kargath",
+   "creator": "Sardaco",
+   "start": 375.84,
+   "end": 402.94
+  },
+  {
+   "id": "eukApZy6sBQ",
+   "farm": "9 · UPPER BLACKROCK SPIRE KEY",
+   "detail": "LBRS gems → Seal of Ascension",
+   "creator": "Sardaco",
+   "start": 411.64,
+   "end": 434.05
+  },
+  {
+   "id": "Pu6sNC0ZJx4",
+   "farm": "10 · PROFESSIONS & TRANSMUTES",
+   "detail": "mats are cheap · cooldowns sell for ~30g",
+   "creator": "Kargoz",
+   "start": 536.15,
+   "end": 581.25
+  },
+  {
+   "id": "eukApZy6sBQ",
+   "farm": "11 · ENCHANTS",
+   "detail": "don't show up naked",
+   "creator": "Sardaco",
+   "start": 494.55,
+   "end": 511.75
+  },
+  {
+   "id": "eukApZy6sBQ",
+   "farm": "11 · CONSUMABLES",
+   "detail": "re-buff after every wipe",
+   "creator": "Sardaco",
+   "start": 532.75,
+   "end": 575.45
+  },
+  {
+   "id": "Pu6sNC0ZJx4",
+   "farm": "12 · THEN: GOLD FOR YOUR EPIC MOUNT",
+   "detail": "1,000g (900g honored)",
+   "creator": "Kargoz",
+   "start": 588.55,
+   "end": 595.65
+  },
+  {
+   "id": "iDfOHBuptLU",
+   "farm": "12 · DON'T STRESS ABOUT GOLD",
+   "detail": "it comes passively",
+   "creator": "Mobalytics",
+   "start": 533.65,
+   "end": 550.45
+  },
+  {
+   "id": "iDfOHBuptLU",
+   "farm": "ENJOY IT",
+   "detail": "",
+   "creator": "Mobalytics",
+   "start": 593.45,
+   "end": 619.85
+  }
+ ]
+}

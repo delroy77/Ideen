@@ -1,5 +1,5 @@
 {
- "status": "ready",
+ "status": "deleted",
  "created": "2026-11-26",
  "source_id": "zJ9TqR0ICUI",
  "source_url": "https://www.youtube.com/watch?v=zJ9TqR0ICUI",
@@ -8,5 +8,9 @@
  "yt_title": "xQc Got Trapped in a GTA 6 Puzzle With No Way Out",
  "description": "xQc gets locked in a GTA 6 puzzle, spends an hour trying to leave and calls the devs diabolical.\n\nSource: https://www.youtube.com/watch?v=zJ9TqR0ICUI\nCredit: xQc",
  "tags": "#xQc #GTA6 #Reaction #Shorts",
- "publish_on": "2026-11-29"
+ "publish_on": "2026-11-29",
+ "publish_at": "2026-11-29T07:00:00Z",
+ "youtube_id": "BIj1IAtRwBQ",
+ "posted": "2026-11-29",
+ "blocked_after": "0-views-2h"
 }

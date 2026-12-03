@@ -1,0 +1,7041 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  }, {
+    "mhModeHint": 2,
+    "juJustifCode": 0,
+    "sdScrollDir": 3
+  } ],
+  "wpWinPositions": [ {
+  
+  }, {
+    "apPoint": 6,
+    "ahHorPos": 20,
+    "avVerPos": 100,
+    "rcRows": 2,
+    "ccCols": 40
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 519797,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 0,
+    "dDurationMs": 4500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Here"
+    }, {
+      "utf8": " are",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " 10",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " more",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " ways",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " make",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " gold",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 2190,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2200,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "WoW"
+    }, {
+      "utf8": " Forever.",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " This",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " is",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " part",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " two",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 2100
+    }, {
+      "utf8": " our",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 4490,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 4500,
+    "dDurationMs": 4900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "gold"
+    }, {
+      "utf8": " farm",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " series.",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " Stay",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " last",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 6790,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 6800,
+    "dDurationMs": 4900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "farm,"
+    }, {
+      "utf8": " righteous",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " orbs.",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " Enchanters",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " need",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 9390,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 9400,
+    "dDurationMs": 4100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "two"
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " them",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " every",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " Crusader",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " enchant,",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 11690,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 11700,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "and"
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " my",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " Horde",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " Realms",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " auction",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " house,",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 13490,
+    "dDurationMs": 3210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 13500,
+    "dDurationMs": 5300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "they"
+    }, {
+      "utf8": " sold",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " about",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " 13",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " 15",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " gold.",
+      "tOffsetMs": 2100
+    } ]
+  }, {
+    "tStartMs": 16690,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 16700,
+    "dDurationMs": 3900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "has"
+    }, {
+      "utf8": " already",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " shut",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " down",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " at",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " least",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " one",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " gold",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 18790,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 18800,
+    "dDurationMs": 3900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "farm."
+    }, {
+      "utf8": " Groups",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " were",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " farming",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " Black",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 20590,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 20600,
+    "dDurationMs": 4000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Morass"
+    }, {
+      "utf8": " devotees",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " one",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " room",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " Black",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 22690,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 22700,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Morass"
+    }, {
+      "utf8": " Hold",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " dungeon,",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " November",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 24590,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 24600,
+    "dDurationMs": 4300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "16th,"
+    }, {
+      "utf8": " Blizzard",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " stopped",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " devotees",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 26890,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 26900,
+    "dDurationMs": 4000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "that"
+    }, {
+      "utf8": " room",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " from",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " dropping",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " loot.",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " So",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " I",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 28890,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 28900,
+    "dDurationMs": 4500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "checked"
+    }, {
+      "utf8": " every",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " farm",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " this",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " video",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " against",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 30890,
+    "dDurationMs": 2510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 30900,
+    "dDurationMs": 5300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "every"
+    }, {
+      "utf8": " hotfix",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " up",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " November",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " 25th,",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 2300
+    } ]
+  }, {
+    "tStartMs": 33390,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 33400,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "all"
+    }, {
+      "utf8": " 10",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " still",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " work.",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " For",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " each",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " farm,",
+      "tOffsetMs": 2100
+    }, {
+      "utf8": " I'll",
+      "tOffsetMs": 2600
+    } ]
+  }, {
+    "tStartMs": 36190,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 36200,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "tell"
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " who",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " it's",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " what",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " need",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 38190,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 38200,
+    "dDurationMs": 4000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "to"
+    }, {
+      "utf8": " farm",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " it.",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " Unless",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " I",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " say",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " otherwise,",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 40390,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 40400,
+    "dDurationMs": 4000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "every"
+    }, {
+      "utf8": " price",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " in this",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " video",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " is",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " auction",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 42190,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 42200,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "house"
+    }, {
+      "utf8": " price",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " US",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " normal",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " Realms",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 44390,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 44400,
+    "dDurationMs": 4500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "November"
+    }, {
+      "utf8": " 26th,",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " where",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " Alliance",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 2300
+    } ]
+  }, {
+    "tStartMs": 46790,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 46800,
+    "dDurationMs": 4500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Horde"
+    }, {
+      "utf8": " differ,",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " I'll",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " give",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " both.",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " Number",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 48890,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 48900,
+    "dDurationMs": 4900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "one"
+    }, {
+      "utf8": " is",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " Torghast,",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " Cultivation",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 51290,
+    "dDurationMs": 2510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 51300,
+    "dDurationMs": 5400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Racial."
+    }, {
+      "utf8": " In",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " Classic,",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " Cultivation",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " just",
+      "tOffsetMs": 2300
+    } ]
+  }, {
+    "tStartMs": 53790,
+    "dDurationMs": 2910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 53800,
+    "dDurationMs": 5300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "gave"
+    }, {
+      "utf8": " Torghast",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " 15",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " extra",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " herbalism",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " skill.",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 56690,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 56700,
+    "dDurationMs": 4500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "WoW"
+    }, {
+      "utf8": " Forever",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " changed",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " it.",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " Now",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 2100
+    }, {
+      "utf8": " use",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 59090,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 59100,
+    "dDurationMs": 3900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Cultivation"
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " herb",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " node,",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " grows",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 61190,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 61200,
+    "dDurationMs": 3800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "a copy"
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " that",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " node",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " that",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " can",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " pick",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 62990,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 63000,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "even"
+    }, {
+      "utf8": " without",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " herbalism.",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " It",
+      "tOffsetMs": 1699
+    }, {
+      "utf8": " has",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 64990,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 65000,
+    "dDurationMs": 4900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "15-minute"
+    }, {
+      "utf8": " cooldown,",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " you can't",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " use",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 67390,
+    "dDurationMs": 2510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 67400,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Cultivation"
+    }, {
+      "utf8": " twice",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " same",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " herb",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " node.",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 69890,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 69900,
+    "dDurationMs": 4700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Sometimes"
+    }, {
+      "utf8": " Cultivation",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " doesn't",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " grow",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 71790,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 71800,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "copy."
+    }, {
+      "utf8": " On",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " November",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " 19th,",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " Blizzard",
+      "tOffsetMs": 2100
+    }, {
+      "utf8": " made",
+      "tOffsetMs": 2500
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 2600
+    } ]
+  }, {
+    "tStartMs": 74590,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 74600,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "fail"
+    }, {
+      "utf8": " less",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " often",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " if",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " your",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " herbalism",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " skill",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 76790,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 76800,
+    "dDurationMs": 4100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "is"
+    }, {
+      "utf8": " high",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " enough",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " pick",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " that",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " herb.",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " So",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 78990,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 79000,
+    "dDurationMs": 4000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "works"
+    }, {
+      "utf8": " best",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " Torghast",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " who",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " also",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " have",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 80890,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 80900,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "herbalism."
+    }, {
+      "utf8": " While",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " level,",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " use",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 82990,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 83000,
+    "dDurationMs": 4000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Cultivation"
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " most",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " expensive",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " herb",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 85090,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 85100,
+    "dDurationMs": 4300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "you"
+    }, {
+      "utf8": " find",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " sell",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " herbs",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " pick",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 86990,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 87000,
+    "dDurationMs": 4500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "from"
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " copy.",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " Number",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " two",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " is",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " rogues",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 89390,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 89400,
+    "dDurationMs": 4100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "saving"
+    }, {
+      "utf8": " up",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " their",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " level",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " 40",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " mount,",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 91490,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 91500,
+    "dDurationMs": 4700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "solo"
+    }, {
+      "utf8": " run",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " Scarlet",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " Monastery",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 93490,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 93500,
+    "dDurationMs": 5200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "graveyard."
+    }, {
+      "utf8": " Two",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " rogue",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " YouTubers,",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " Sneaky",
+      "tOffsetMs": 2300
+    } ]
+  }, {
+    "tStartMs": 96190,
+    "dDurationMs": 2510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 96200,
+    "dDurationMs": 4000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Shawn"
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " Gauner,",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " farm",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " solo.",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " They",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 98690,
+    "dDurationMs": 1510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 98700,
+    "dDurationMs": 3800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "make"
+    }, {
+      "utf8": " their",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " gold",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " from",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " chests",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 100190,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 100200,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "graveyard,"
+    }, {
+      "utf8": " from",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " three",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " rare",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " elites",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " that",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 102490,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 102500,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "can"
+    }, {
+      "utf8": " spawn",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " there,",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " from",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " selling",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " what",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 104390,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 104400,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "they"
+    }, {
+      "utf8": " loot",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " vendor.",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " The",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " three",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " rare",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 106690,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 106700,
+    "dDurationMs": 5600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "elites"
+    }, {
+      "utf8": " are",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " Ashir",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " Sleepless,",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " Fallen",
+      "tOffsetMs": 2300
+    } ]
+  }, {
+    "tStartMs": 109390,
+    "dDurationMs": 2910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 109400,
+    "dDurationMs": 5400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Champion,"
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " Iron",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " Spine.",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " Sneaky",
+      "tOffsetMs": 2100
+    }, {
+      "utf8": " Shawn",
+      "tOffsetMs": 2500
+    } ]
+  }, {
+    "tStartMs": 112290,
+    "dDurationMs": 2510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 112300,
+    "dDurationMs": 4300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "also"
+    }, {
+      "utf8": " uses",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " Pick",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " Pocket",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " graveyard.",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 114790,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 114800,
+    "dDurationMs": 4500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "In"
+    }, {
+      "utf8": " Sneaky",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " Shawn's",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " video",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " from",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " November",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 116590,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 116600,
+    "dDurationMs": 4092,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "17th,"
+    }, {
+      "utf8": " he",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " says",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " you'll",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " want",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " at",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " least",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " 70",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 119290,
+    "dDurationMs": 1402,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 119300,
+    "dDurationMs": 3092,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "lock"
+    }, {
+      "utf8": " picking",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 500
+    } ]
+  }, {
+    "tStartMs": 120682,
+    "dDurationMs": 1710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 120692,
+    "dDurationMs": 4000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "and"
+    }, {
+      "utf8": " that",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " you'll",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " make",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " about",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " five",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " to 10",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 122382,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 122392,
+    "dDurationMs": 5100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "gold"
+    }, {
+      "utf8": " an",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " hour.",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " In",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " Gountner's",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " video",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " from",
+      "tOffsetMs": 2100
+    } ]
+  }, {
+    "tStartMs": 124682,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 124692,
+    "dDurationMs": 5200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "November"
+    }, {
+      "utf8": " 19th,",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " he",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " says",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " he",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " makes",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " about",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " 18",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 127482,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 127492,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "gold"
+    }, {
+      "utf8": " an",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " hour.",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " Both",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " those",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " videos",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " came",
+      "tOffsetMs": 2100
+    } ]
+  }, {
+    "tStartMs": 129882,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 129892,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "out"
+    }, {
+      "utf8": " before",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " Blizzard's",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " November",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " 20th",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 131882,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 131892,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "hotfix."
+    }, {
+      "utf8": " Blizzard's",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " hotfix",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " notes",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " from",
+      "tOffsetMs": 2100
+    } ]
+  }, {
+    "tStartMs": 134082,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 134092,
+    "dDurationMs": 4300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "that"
+    }, {
+      "utf8": " day",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " say",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " can",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " now",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " enter",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " each",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 136082,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 136092,
+    "dDurationMs": 4900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "dungeon"
+    }, {
+      "utf8": " only",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " five",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " times",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " an",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " hour,",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " down",
+      "tOffsetMs": 2100
+    } ]
+  }, {
+    "tStartMs": 138382,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 138392,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "from"
+    }, {
+      "utf8": " 10.",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " So",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " may",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " get",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " fewer",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " runs",
+      "tOffsetMs": 2200
+    }, {
+      "utf8": " an",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 140982,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 140992,
+    "dDurationMs": 5100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "hour"
+    }, {
+      "utf8": " than",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " they",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " did.",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " Number",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " three",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " is",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 143182,
+    "dDurationMs": 2910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 143192,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "miners"
+    }, {
+      "utf8": " with",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " 230",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " skill,",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " dark",
+      "tOffsetMs": 2200
+    }, {
+      "utf8": " iron",
+      "tOffsetMs": 2700
+    } ]
+  }, {
+    "tStartMs": 146082,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 146092,
+    "dDurationMs": 5100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "deposits."
+    }, {
+      "utf8": " You'll",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " find",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " them",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " Searing",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 148182,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 148192,
+    "dDurationMs": 4900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Gorge"
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " Burning",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " Steps.",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " Dark",
+      "tOffsetMs": 2100
+    }, {
+      "utf8": " iron",
+      "tOffsetMs": 2400
+    }, {
+      "utf8": " ore",
+      "tOffsetMs": 2700
+    } ]
+  }, {
+    "tStartMs": 151182,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 151192,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "sold"
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " about",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " nine",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " silver",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " each",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 153082,
+    "dDurationMs": 3110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 153092,
+    "dDurationMs": 5400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Alliance"
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " 16",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " silver",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " Horde.",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " You",
+      "tOffsetMs": 2800
+    }, {
+      "utf8": " can",
+      "tOffsetMs": 2900
+    } ]
+  }, {
+    "tStartMs": 156182,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 156192,
+    "dDurationMs": 4900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "smelt"
+    }, {
+      "utf8": " eight",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " dark",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " iron",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " ore",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " into",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " a dark",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 158482,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 158492,
+    "dDurationMs": 5100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "iron"
+    }, {
+      "utf8": " bar,",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " but",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " only",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " at",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " Blackforge",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 161082,
+    "dDurationMs": 2510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 161092,
+    "dDurationMs": 5200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Blackrock"
+    }, {
+      "utf8": " Depths.",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " Dark",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " iron",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " bars",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " sold",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 163582,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 163592,
+    "dDurationMs": 6000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "for"
+    }, {
+      "utf8": " about",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " one",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " gold",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " 13",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " Alliance",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 2500
+    } ]
+  }, {
+    "tStartMs": 166282,
+    "dDurationMs": 3310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 166292,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "one"
+    }, {
+      "utf8": " gold",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " 73",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " Horde.",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " On",
+      "tOffsetMs": 2200
+    }, {
+      "utf8": " both",
+      "tOffsetMs": 2400
+    }, {
+      "utf8": " factions,",
+      "tOffsetMs": 2600
+    } ]
+  }, {
+    "tStartMs": 169582,
+    "dDurationMs": 1510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 169592,
+    "dDurationMs": 4300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "that's"
+    }, {
+      "utf8": " more",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " than",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " you'd",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " get",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " selling",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 171082,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 171092,
+    "dDurationMs": 5300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "the"
+    }, {
+      "utf8": " eight",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " ore.",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " On",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " November",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " 21st,",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " dark",
+      "tOffsetMs": 2500
+    } ]
+  }, {
+    "tStartMs": 173882,
+    "dDurationMs": 2510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 173892,
+    "dDurationMs": 5600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "iron"
+    }, {
+      "utf8": " bars",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " sold",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " about",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " two",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " gold",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " 15",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 2300
+    } ]
+  }, {
+    "tStartMs": 176382,
+    "dDurationMs": 3110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 176392,
+    "dDurationMs": 5200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "two"
+    }, {
+      "utf8": " gold",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " 50.",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " So",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " they've",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " dropped",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 2300
+    }, {
+      "utf8": " lot",
+      "tOffsetMs": 2400
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 2900
+    } ]
+  }, {
+    "tStartMs": 179482,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 179492,
+    "dDurationMs": 3900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "five"
+    }, {
+      "utf8": " days.",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " I think",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " that's",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " because",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " more",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 181582,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 181592,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "players"
+    }, {
+      "utf8": " are",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " now",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " high",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " enough",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " level",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 183382,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 183392,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "mine"
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " Searing",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " Gorge",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " Burning",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " Steps,",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 185782,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 185792,
+    "dDurationMs": 4900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "so"
+    }, {
+      "utf8": " dark",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " iron",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " prices",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " will",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " probably",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " keep",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 187982,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 187992,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "falling."
+    }, {
+      "utf8": " Blacksmiths",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " need",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " dark",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " iron",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " bars",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 190682,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 190692,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "for"
+    }, {
+      "utf8": " gear",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " like",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " dark",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " iron",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " mail",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " dark",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 192782,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 192792,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "iron"
+    }, {
+      "utf8": " shoulders,",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " engineers",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " use",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " one",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 195082,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 195092,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "dark"
+    }, {
+      "utf8": " iron",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " bar",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " make",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " three",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " dark",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " iron",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 197182,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 197192,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "bombs."
+    }, {
+      "utf8": " Once",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " in a",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " while,",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " a deposit",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " also",
+      "tOffsetMs": 2300
+    } ]
+  }, {
+    "tStartMs": 199882,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 199892,
+    "dDurationMs": 4100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "gives"
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " Blood",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " Mountain,",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " which",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 201782,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 201792,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "sold"
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " about",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " one",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " gold",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " Alliance",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 203982,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 203992,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "two"
+    }, {
+      "utf8": " gold",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " Horde.",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " WoW",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " Forever",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " added",
+      "tOffsetMs": 2100
+    } ]
+  }, {
+    "tStartMs": 206382,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 206392,
+    "dDurationMs": 4500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "three"
+    }, {
+      "utf8": " trinkets",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " that",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " enchanters",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " make",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " with",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 208182,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 208192,
+    "dDurationMs": 4700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "it,"
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " Dormant,",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " Frozen,",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " Molten",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 210882,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 210892,
+    "dDurationMs": 5300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Heart"
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " the Mountain.",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " Number",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " four",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " is",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 212882,
+    "dDurationMs": 3310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 212892,
+    "dDurationMs": 5700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "for"
+    }, {
+      "utf8": " herbalists",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " with",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " 245",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " skill,",
+      "tOffsetMs": 2100
+    }, {
+      "utf8": " Ghost",
+      "tOffsetMs": 2900
+    } ]
+  }, {
+    "tStartMs": 216182,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 216192,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Mushroom."
+    }, {
+      "utf8": " You'll",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " find",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " Maradon",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 2100
+    } ]
+  }, {
+    "tStartMs": 218582,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 218592,
+    "dDurationMs": 4900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "in"
+    }, {
+      "utf8": " caves",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " Hinterlands.",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " Alchemists",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 221182,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 221192,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "turn"
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " into",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " Ghost",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " Dye.",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " WoW",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " Forever's",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 223482,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 223492,
+    "dDurationMs": 4000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Ghost"
+    }, {
+      "utf8": " Dye",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " recipe",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " takes",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " two",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " Ghost",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 225382,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 225392,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Mushrooms,"
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " purple",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " dye,",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " crystal",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 227482,
+    "dDurationMs": 2510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 227492,
+    "dDurationMs": 5200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "vial,"
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " makes",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " two",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " Ghost",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " Dyes.",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " In",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 229982,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 229992,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Classic,"
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " made",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " one.",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " Tailors",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " need",
+      "tOffsetMs": 2100
+    }, {
+      "utf8": " Ghost",
+      "tOffsetMs": 2300
+    } ]
+  }, {
+    "tStartMs": 232682,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 232692,
+    "dDurationMs": 4500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Dye"
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " Ghostweave",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " Gear,",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " like",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 234582,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 234592,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Ghostweave"
+    }, {
+      "utf8": " Belt",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " Gloves.",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " Tailors",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " also",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 237182,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 237192,
+    "dDurationMs": 3800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "need"
+    }, {
+      "utf8": " eight",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " Ghost",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " Dye",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " each",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " Belt",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 239182,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 239192,
+    "dDurationMs": 4702,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "of"
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " Archmage,",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1102
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " Spell",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 240982,
+    "dDurationMs": 2912,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 240992,
+    "dDurationMs": 5102,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Mastery,"
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " the True",
+      "tOffsetMs": 1302
+    }, {
+      "utf8": " Faith",
+      "tOffsetMs": 1602
+    }, {
+      "utf8": " Vestments.",
+      "tOffsetMs": 1902
+    } ]
+  }, {
+    "tStartMs": 243884,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 243894,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Alchemists"
+    }, {
+      "utf8": " also",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " use",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " Ghost",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " Mushroom",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 246084,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 246094,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Elixir"
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " Shadow",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " Power",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " Limited",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 248284,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 248294,
+    "dDurationMs": 5500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Invulnerability"
+    }, {
+      "utf8": " Potion.",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " Ghost",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " Mushrooms",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 250684,
+    "dDurationMs": 3110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 250694,
+    "dDurationMs": 6000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "sold"
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " about",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " 35",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " 40",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " Silver",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 2500
+    }, {
+      "utf8": " Ghost",
+      "tOffsetMs": 2800
+    } ]
+  }, {
+    "tStartMs": 253784,
+    "dDurationMs": 2910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 253794,
+    "dDurationMs": 6100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Dye"
+    }, {
+      "utf8": " sold",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " about",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " 53",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " Silver",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 2100
+    }, {
+      "utf8": " Alliance",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 256684,
+    "dDurationMs": 3210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 256694,
+    "dDurationMs": 6700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "and"
+    }, {
+      "utf8": " 95",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " Silver",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " Horde.",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " Number",
+      "tOffsetMs": 2300
+    }, {
+      "utf8": " five",
+      "tOffsetMs": 2500
+    }, {
+      "utf8": " is",
+      "tOffsetMs": 3000
+    } ]
+  }, {
+    "tStartMs": 259884,
+    "dDurationMs": 3510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 259894,
+    "dDurationMs": 5400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "for"
+    }, {
+      "utf8": " miners",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " with",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " 275",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " skill,",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " Rich",
+      "tOffsetMs": 2700
+    }, {
+      "utf8": " Thorium",
+      "tOffsetMs": 3000
+    } ]
+  }, {
+    "tStartMs": 263384,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 263394,
+    "dDurationMs": 4500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Veins."
+    }, {
+      "utf8": " You'll",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " find",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " them",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " Burning",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 265284,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 265294,
+    "dDurationMs": 5100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Steppes,"
+    }, {
+      "utf8": " Azshara,",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " the Western",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 2300
+    } ]
+  }, {
+    "tStartMs": 267884,
+    "dDurationMs": 2510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 267894,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Eastern"
+    }, {
+      "utf8": " Plaguelands.",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " Along",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " with",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " ore,",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 270384,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 270394,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "they"
+    }, {
+      "utf8": " can",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " give",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " Arcane",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " Crystals.",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 272484,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 272494,
+    "dDurationMs": 6100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Arcane"
+    }, {
+      "utf8": " Crystals",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " sold",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " about",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " 11",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " Gold",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 274784,
+    "dDurationMs": 3810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 274794,
+    "dDurationMs": 6200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "90"
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " Alliance",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " 12",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " Gold",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " 65",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 2800
+    }, {
+      "utf8": " Horde.",
+      "tOffsetMs": 2900
+    } ]
+  }, {
+    "tStartMs": 278584,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 278594,
+    "dDurationMs": 5500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "On"
+    }, {
+      "utf8": " November",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " 21st,",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " they",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " sold",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " about",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " 12",
+      "tOffsetMs": 2100
+    } ]
+  }, {
+    "tStartMs": 280984,
+    "dDurationMs": 3110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 280994,
+    "dDurationMs": 5400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Gold"
+    }, {
+      "utf8": " 80",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " 15",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " Gold",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " 85.",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " So,",
+      "tOffsetMs": 2600
+    }, {
+      "utf8": " they've",
+      "tOffsetMs": 2900
+    } ]
+  }, {
+    "tStartMs": 284084,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 284094,
+    "dDurationMs": 4100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "dropped,"
+    }, {
+      "utf8": " too.",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " Alchemists",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " need",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " an",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " Arcane",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 286384,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 286394,
+    "dDurationMs": 4300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Crystal"
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " every",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " Arcanite",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " Bar",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " they",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 288184,
+    "dDurationMs": 2510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 288194,
+    "dDurationMs": 5200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "transmute"
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " Enchanters",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " need",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " four",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 2300
+    } ]
+  }, {
+    "tStartMs": 290684,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 290694,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Enchant"
+    }, {
+      "utf8": " 2H",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " Weapon",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " Strength.",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " The",
+      "tOffsetMs": 2200
+    }, {
+      "utf8": " Arcanite",
+      "tOffsetMs": 2300
+    } ]
+  }, {
+    "tStartMs": 293384,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 293394,
+    "dDurationMs": 4500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Transmute"
+    }, {
+      "utf8": " also",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " needs",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " a Philosopher's",
+      "tOffsetMs": 1300
+    } ]
+  }, {
+    "tStartMs": 295284,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 295294,
+    "dDurationMs": 5300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Stone"
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " each",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " alchemist",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " can",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " only",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " do",
+      "tOffsetMs": 2200
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 297884,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 297894,
+    "dDurationMs": 5700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "once"
+    }, {
+      "utf8": " every",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " two",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " days.",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " Number",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " six",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " is",
+      "tOffsetMs": 2400
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 2500
+    } ]
+  }, {
+    "tStartMs": 300584,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 300594,
+    "dDurationMs": 5600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "anyone"
+    }, {
+      "utf8": " around",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " level",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " 52",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " 55.",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " The",
+      "tOffsetMs": 2900
+    } ]
+  }, {
+    "tStartMs": 303584,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 303594,
+    "dDurationMs": 5700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Spiders"
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " Western",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " Plaguelands.",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " Carrion",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 306184,
+    "dDurationMs": 3110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 306194,
+    "dDurationMs": 6400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Lurkers"
+    }, {
+      "utf8": " are",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " level",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " 52",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " 53",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 2600
+    }, {
+      "utf8": " Plague",
+      "tOffsetMs": 2800
+    } ]
+  }, {
+    "tStartMs": 309284,
+    "dDurationMs": 3310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 309294,
+    "dDurationMs": 5800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Lurkers"
+    }, {
+      "utf8": " are",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " level",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " 54",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " 55.",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " Going",
+      "tOffsetMs": 2800
+    }, {
+      "utf8": " by",
+      "tOffsetMs": 3000
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 3200
+    } ]
+  }, {
+    "tStartMs": 312584,
+    "dDurationMs": 2510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 312594,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "drop"
+    }, {
+      "utf8": " data",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " Max",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " DPS",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " website,",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " these",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 315084,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 315094,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "spiders"
+    }, {
+      "utf8": " drop",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " Ironweb",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " Spider",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " Silk",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " about",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 317384,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 317394,
+    "dDurationMs": 5500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "once"
+    }, {
+      "utf8": " every",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " seven",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " kills.",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " Ironweb",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " Spider",
+      "tOffsetMs": 2300
+    } ]
+  }, {
+    "tStartMs": 320084,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 320094,
+    "dDurationMs": 5300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Silk"
+    }, {
+      "utf8": " sold",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " about",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " 70",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " 85",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " Silver",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 322884,
+    "dDurationMs": 2510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 322894,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "each."
+    }, {
+      "utf8": " Tailors",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " need",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " Runecloth",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " Gear",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 325384,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 325394,
+    "dDurationMs": 3900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "like"
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " Runecloth",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " Robe",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 327284,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 327294,
+    "dDurationMs": 3600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Ghost"
+    }, {
+      "utf8": " Weave",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " Gear",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " from",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " number",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " four.",
+      "tOffsetMs": 1300
+    } ]
+  }, {
+    "tStartMs": 329284,
+    "dDurationMs": 1610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 329294,
+    "dDurationMs": 4100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Leatherworkers"
+    }, {
+      "utf8": " also",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " need",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 330884,
+    "dDurationMs": 2510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 330894,
+    "dDurationMs": 5400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Stormshroud"
+    }, {
+      "utf8": " Gloves.",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " Number",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " seven",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " is",
+      "tOffsetMs": 2200
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 333384,
+    "dDurationMs": 2910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 333394,
+    "dDurationMs": 5400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "anyone"
+    }, {
+      "utf8": " around",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " level",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " 54",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " 58,",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 2800
+    } ]
+  }, {
+    "tStartMs": 336284,
+    "dDurationMs": 2510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 336294,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Elementals"
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " Eastern",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " Plaguelands.",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " The",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 338784,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 338794,
+    "dDurationMs": 6000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ones"
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " want",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " are",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " Blighted",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " Surges",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " at",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 340884,
+    "dDurationMs": 3910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 340894,
+    "dDurationMs": 8000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "level"
+    }, {
+      "utf8": " 54",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " 55,",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " Plague",
+      "tOffsetMs": 2100
+    }, {
+      "utf8": " Ravagers",
+      "tOffsetMs": 2400
+    }, {
+      "utf8": " at",
+      "tOffsetMs": 3000
+    }, {
+      "utf8": " 55",
+      "tOffsetMs": 3200
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 3800
+    } ]
+  }, {
+    "tStartMs": 344784,
+    "dDurationMs": 4110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 344794,
+    "dDurationMs": 7300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "56,"
+    }, {
+      "utf8": " Blighted",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " Horrors",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " at",
+      "tOffsetMs": 2100
+    }, {
+      "utf8": " 56",
+      "tOffsetMs": 2200
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 2800
+    }, {
+      "utf8": " 57,",
+      "tOffsetMs": 2900
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 3900
+    } ]
+  }, {
+    "tStartMs": 348884,
+    "dDurationMs": 3210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 348894,
+    "dDurationMs": 5300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Plague"
+    }, {
+      "utf8": " Monstrosities",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " at",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " 57",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " 58.",
+      "tOffsetMs": 2200
+    }, {
+      "utf8": " They",
+      "tOffsetMs": 3100
+    } ]
+  }, {
+    "tStartMs": 352084,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 352094,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "sometimes"
+    }, {
+      "utf8": " drop",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " Essence",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " Water",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " like",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 354184,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 354194,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "they"
+    }, {
+      "utf8": " did",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " Classic.",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " Essence",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " Water",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 356284,
+    "dDurationMs": 2510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 356294,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "sold"
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " about",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " five",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " Gold",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " Alliance",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 358784,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 358794,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "six"
+    }, {
+      "utf8": " Gold",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " Horde.",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " The",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " Dormant",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " Heart",
+      "tOffsetMs": 2100
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 2300
+    } ]
+  }, {
+    "tStartMs": 361084,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 361094,
+    "dDurationMs": 4001,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "the"
+    }, {
+      "utf8": " Mountain,",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " one",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " those",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " new",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " trinkets",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 362984,
+    "dDurationMs": 2111,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 362994,
+    "dDurationMs": 4301,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "from"
+    }, {
+      "utf8": " number",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " three,",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " needs",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " one",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " Essence",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 365085,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 365095,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "water,"
+    }, {
+      "utf8": " one",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " blood",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " the mountain,",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 367285,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 367295,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "three"
+    }, {
+      "utf8": " small",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " brilliant",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " shards.",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " Alchemists",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 369885,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 369895,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "can"
+    }, {
+      "utf8": " transmute",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " essence",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " water",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " into",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 371885,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 371895,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "essence"
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " air",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " or",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " essence",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " undeath.",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 374685,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 374695,
+    "dDurationMs": 6000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Number"
+    }, {
+      "utf8": " eight",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " is",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " anyone",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " around",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " level",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 376685,
+    "dDurationMs": 4010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 376695,
+    "dDurationMs": 5700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "55"
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " 57,",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " dust",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " stormers",
+      "tOffsetMs": 2400
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 2800
+    }, {
+      "utf8": " Silithus.",
+      "tOffsetMs": 3000
+    } ]
+  }, {
+    "tStartMs": 380685,
+    "dDurationMs": 1710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 380695,
+    "dDurationMs": 3900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "They're"
+    }, {
+      "utf8": " elementals,",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " they",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " drop",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " an",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 382385,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 382395,
+    "dDurationMs": 4700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "essence"
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " air",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " about",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " once",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " every",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " three",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 384585,
+    "dDurationMs": 2510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 384595,
+    "dDurationMs": 4100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "kills."
+    }, {
+      "utf8": " On",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " auction",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " house,",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " essence",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 2300
+    } ]
+  }, {
+    "tStartMs": 387085,
+    "dDurationMs": 1610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 387095,
+    "dDurationMs": 4700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "air"
+    }, {
+      "utf8": " sold",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " about",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " three",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " gold",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 388685,
+    "dDurationMs": 3110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 388695,
+    "dDurationMs": 5200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Alliance"
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " two",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " gold",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " 25",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 2100
+    }, {
+      "utf8": " Horde.",
+      "tOffsetMs": 2200
+    }, {
+      "utf8": " It",
+      "tOffsetMs": 3000
+    } ]
+  }, {
+    "tStartMs": 391785,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 391795,
+    "dDurationMs": 4700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "sold"
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " over",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " three",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " gold",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " both",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 393885,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 393895,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "November"
+    }, {
+      "utf8": " 21st.",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " Enchanters",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " need",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " two",
+      "tOffsetMs": 2300
+    } ]
+  }, {
+    "tStartMs": 396485,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 396495,
+    "dDurationMs": 4500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "essence"
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " air",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " enchant",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " weapon",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 398285,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 398295,
+    "dDurationMs": 5200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "agility"
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " four",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " enchant",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " gloves",
+      "tOffsetMs": 2100
+    } ]
+  }, {
+    "tStartMs": 400985,
+    "dDurationMs": 2510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 400995,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "superior"
+    }, {
+      "utf8": " agility.",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " Alchemists",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " can",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " also",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 403485,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 403495,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "transmute"
+    }, {
+      "utf8": " essence",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " air",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " into",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " essence",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 405785,
+    "dDurationMs": 2510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 405795,
+    "dDurationMs": 6100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "fire."
+    }, {
+      "utf8": " Number",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " nine",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " is",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " anyone",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " around",
+      "tOffsetMs": 2100
+    } ]
+  }, {
+    "tStartMs": 408285,
+    "dDurationMs": 3610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 408295,
+    "dDurationMs": 6200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "level"
+    }, {
+      "utf8": " 57",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " 59,",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 2200
+    }, {
+      "utf8": " Mossflayer",
+      "tOffsetMs": 2300
+    }, {
+      "utf8": " trolls",
+      "tOffsetMs": 2900
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 3400
+    } ]
+  }, {
+    "tStartMs": 411885,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 411895,
+    "dDurationMs": 4700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Eastern"
+    }, {
+      "utf8": " Plaguelands.",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " Mossflayer",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " scouts,",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 414485,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 414495,
+    "dDurationMs": 5100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "cannibals,"
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " shadow",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " hunters",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " drop",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 416585,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 416595,
+    "dDurationMs": 5600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "powerful"
+    }, {
+      "utf8": " mojo",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " about",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " once",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " every",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " 10",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " kills.",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 419585,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 419595,
+    "dDurationMs": 5600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Powerful"
+    }, {
+      "utf8": " mojo",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " sold",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " about",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " one",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " gold",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " 20",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 422185,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 422195,
+    "dDurationMs": 5500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "to"
+    }, {
+      "utf8": " one",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " gold",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " 50",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " Alliance",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 2200
+    }, {
+      "utf8": " two",
+      "tOffsetMs": 2600
+    }, {
+      "utf8": " gold",
+      "tOffsetMs": 2800
+    } ]
+  }, {
+    "tStartMs": 425185,
+    "dDurationMs": 2510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 425195,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "75"
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " three",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " gold",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " Horde.",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 427685,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 427695,
+    "dDurationMs": 3700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Leatherworkers"
+    }, {
+      "utf8": " need",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " two",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " powerful",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " mojo",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 429785,
+    "dDurationMs": 1610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 429795,
+    "dDurationMs": 3700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "for"
+    }, {
+      "utf8": " Might",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " Timbermaw,",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 431385,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 431395,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "blacksmiths"
+    }, {
+      "utf8": " need",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " four",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " enchanted",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 433485,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 433495,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "battle"
+    }, {
+      "utf8": " hammer.",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " Number",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " 10",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " is",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " groups",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 435785,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 435795,
+    "dDurationMs": 4900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "running"
+    }, {
+      "utf8": " Stratholme",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " near",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " level",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " 60,",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 438085,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 438095,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "righteous"
+    }, {
+      "utf8": " orbs.",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " Same",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " as",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " Classic,",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 440685,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 440695,
+    "dDurationMs": 3800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "righteous"
+    }, {
+      "utf8": " orbs",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " drop",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " from",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " crimson",
+      "tOffsetMs": 1300
+    } ]
+  }, {
+    "tStartMs": 442485,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 442495,
+    "dDurationMs": 3600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "mobs"
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " live",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " side",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " Stratholme,",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 444485,
+    "dDurationMs": 1610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 444495,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "like"
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " crimson",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " guardsmen,",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " crimson",
+      "tOffsetMs": 1300
+    } ]
+  }, {
+    "tStartMs": 446085,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 446095,
+    "dDurationMs": 4900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "conjurers,"
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " crimson",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " inquisitors.",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " The",
+      "tOffsetMs": 2500
+    } ]
+  }, {
+    "tStartMs": 448685,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 448695,
+    "dDurationMs": 5100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "crimson"
+    }, {
+      "utf8": " guardsmen",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " crimson",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " conjurers",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 450985,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 450995,
+    "dDurationMs": 6000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "are"
+    }, {
+      "utf8": " level",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " 57",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " 58",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " elites,",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 2600
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 2700
+    } ]
+  }, {
+    "tStartMs": 453785,
+    "dDurationMs": 3210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 453795,
+    "dDurationMs": 5400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "crimson"
+    }, {
+      "utf8": " inquisitors",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " are",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " level",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " 59",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 2200
+    }, {
+      "utf8": " 60.",
+      "tOffsetMs": 2300
+    } ]
+  }, {
+    "tStartMs": 456985,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 456995,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Enchanters"
+    }, {
+      "utf8": " need",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " two",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " righteous",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " orbs",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 459185,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 459195,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "four"
+    }, {
+      "utf8": " large",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " brilliant",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " shards",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " every",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 461385,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 461395,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "enchant"
+    }, {
+      "utf8": " weapon",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " crusader.",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " On",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " auction",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 463785,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 463795,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "house,"
+    }, {
+      "utf8": " righteous",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " orbs",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " sold",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " about",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 465785,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 465795,
+    "dDurationMs": 4900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "seven"
+    }, {
+      "utf8": " gold",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " 80",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " Alliance",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " eight",
+      "tOffsetMs": 2200
+    }, {
+      "utf8": " gold",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 468385,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 468395,
+    "dDurationMs": 5300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "90"
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " Horde,",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " little",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " lower",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " than",
+      "tOffsetMs": 2100
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 470685,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 470695,
+    "dDurationMs": 5200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "November"
+    }, {
+      "utf8": " 21st.",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " On",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " my",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " Horde",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " realm,",
+      "tOffsetMs": 2100
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 2600
+    }, {
+      "utf8": " US",
+      "tOffsetMs": 2700
+    } ]
+  }, {
+    "tStartMs": 473685,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 473695,
+    "dDurationMs": 5100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "PvP"
+    }, {
+      "utf8": " realm,",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " righteous",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " orbs",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " went",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " up",
+      "tOffsetMs": 2100
+    } ]
+  }, {
+    "tStartMs": 475885,
+    "dDurationMs": 2910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 475895,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "instead."
+    }, {
+      "utf8": " They",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " sold",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " about",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " 13",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 2200
+    }, {
+      "utf8": " 15",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 478785,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 478795,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "gold,"
+    }, {
+      "utf8": " up",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " from",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " about",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " nine",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " gold",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 480885,
+    "dDurationMs": 2510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 480895,
+    "dDurationMs": 3900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "November"
+    }, {
+      "utf8": " 24th.",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " Blacksmiths",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " also",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " need",
+      "tOffsetMs": 2300
+    } ]
+  }, {
+    "tStartMs": 483385,
+    "dDurationMs": 1410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 483395,
+    "dDurationMs": 3300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "righteous"
+    }, {
+      "utf8": " orbs",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " Arcanite",
+      "tOffsetMs": 1000
+    } ]
+  }, {
+    "tStartMs": 484785,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 484795,
+    "dDurationMs": 4302,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "champion,"
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " tailors",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " need",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " them",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 486685,
+    "dDurationMs": 2412,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 486695,
+    "dDurationMs": 4802,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Truefaith"
+    }, {
+      "utf8": " vestments.",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " If",
+      "tOffsetMs": 1502
+    }, {
+      "utf8": " an",
+      "tOffsetMs": 1602
+    }, {
+      "utf8": " orb",
+      "tOffsetMs": 1702
+    }, {
+      "utf8": " doesn'",
+      "tOffsetMs": 2002
+    } ]
+  }, {
+    "tStartMs": 489087,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 489097,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "sell,"
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " vendor",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " still",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " pays",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " two",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " gold",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 2300
+    } ]
+  }, {
+    "tStartMs": 491487,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 491497,
+    "dDurationMs": 4700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "it."
+    }, {
+      "utf8": " That's",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " 10",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " more",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " farms.",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " Thorn",
+      "tOffsetMs": 2300
+    } ]
+  }, {
+    "tStartMs": 494087,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 494097,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "cultivation,"
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " rogue",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " run",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " Scarlet",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 496187,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 496197,
+    "dDurationMs": 4700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Monastery,"
+    }, {
+      "utf8": " dark",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " iron",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " ore,",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " ghost",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 498487,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 498497,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "mushroom,"
+    }, {
+      "utf8": " rich",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " thorium",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " veins,",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " iron",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " web",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 500887,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 500897,
+    "dDurationMs": 4900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "spider"
+    }, {
+      "utf8": " silk,",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " essence",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " water,",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " essence",
+      "tOffsetMs": 2100
+    } ]
+  }, {
+    "tStartMs": 503287,
+    "dDurationMs": 2510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 503297,
+    "dDurationMs": 5100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "of"
+    }, {
+      "utf8": " air,",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " powerful",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " mojo,",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " righteous",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 505787,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 505797,
+    "dDurationMs": 5200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "orbs."
+    }, {
+      "utf8": " Our",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " first",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " gold",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " farms",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " video",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " has",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " 10",
+      "tOffsetMs": 2300
+    } ]
+  }, {
+    "tStartMs": 508387,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 508397,
+    "dDurationMs": 4900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "more,"
+    }, {
+      "utf8": " including",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " cloth,",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " leather,",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 2100
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 2500
+    } ]
+  }, {
+    "tStartMs": 510987,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 510997,
+    "dDurationMs": 3900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "weekly"
+    }, {
+      "utf8": " quest",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " called",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " In",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " Demand.",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " Have",
+      "tOffsetMs": 2100
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 513287,
+    "dDurationMs": 1610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 513297,
+    "dDurationMs": 3500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "found"
+    }, {
+      "utf8": " a gold",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " farm",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " we",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " haven't",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " covered",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 514887,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 514897,
+    "dDurationMs": 4900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "yet?"
+    }, {
+      "utf8": " Tell",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " me",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " the comments,",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 516787,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 516797,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "might"
+    }, {
+      "utf8": " be",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " part",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " three.",
+      "tOffsetMs": 700
+    } ]
+  } ]
+}

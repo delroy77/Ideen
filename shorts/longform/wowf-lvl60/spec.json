@@ -1,0 +1,205 @@
+{
+ "target": 0,
+ "intro": {
+  "text": "LEVEL 60\\NNOW WHAT?\\N{\\fs60}WOW FOREVER ENDGAME CHECKLIST",
+  "dur": 6
+ },
+ "outro": {
+  "text": "SUBSCRIBE\\N{\\fs60}for more WoW Forever"
+ },
+ "segments": [
+  {
+   "id": "WIBgkMPr-54",
+   "from": "just have to turn in a quest",
+   "to": "with no experience bar",
+   "after": 2200,
+   "farm": "DING! LEVEL 60",
+   "detail": "Xaryu hits max level",
+   "creator": "Xaryu"
+  },
+  {
+   "id": "iDfOHBuptLU",
+   "from": "congratulations you've just hit",
+   "to": "do next",
+   "farm": "SO... NOW WHAT?",
+   "detail": "the level 60 checklist",
+   "creator": "Mobalytics"
+  },
+  {
+   "id": "Pu6sNC0ZJx4",
+   "from": "what's the first thing you do when you hit 60",
+   "to": "that is step number one",
+   "farm": "1 · CLEAN UP & RESPEC LEGACY POINTS",
+   "detail": "endgame UI · legacy points to rep / honor / gold",
+   "creator": "Kargoz"
+  },
+  {
+   "id": "Pu6sNC0ZJx4",
+   "from": "step number two what you're going to do",
+   "to": "i wouldn't overdo it with dungeons",
+   "farm": "2 · GUARANTEED QUEST REWARDS",
+   "detail": "BRD · LBRS/UBRS · Scholomance · Sunken Temple",
+   "creator": "Kargoz"
+  },
+  {
+   "id": "eukApZy6sBQ",
+   "from": "the first thing you could do when you hit level 60",
+   "to": "that thing will give you 100 g",
+   "farm": "3 · DUNGEON WEEKLY IN BOOTY BAY",
+   "detail": "up to 100 gold every week",
+   "creator": "Sardaco"
+  },
+  {
+   "id": "eukApZy6sBQ",
+   "from": "every time you do a dungeon",
+   "to": "might be pre-bis",
+   "farm": "3 · TARNISHED UNDERMINE REELS",
+   "detail": "50 / 75 / 100 / 125 reels → vendor gear",
+   "creator": "Sardaco"
+  },
+  {
+   "id": "eukApZy6sBQ",
+   "from": "the next thing you want to start doing",
+   "to": "as possible",
+   "farm": "4 · PRE-BIS & HIT CAP",
+   "detail": "1–3 options per slot · 8% hit",
+   "creator": "Sardaco"
+  },
+  {
+   "id": "unPDx03vAs4",
+   "from": "one of the big questions right now",
+   "to": "few things you should know",
+   "farm": "5 · IS TIER 0.5 WORTH IT?",
+   "detail": "the full Soulforge set, tested",
+   "creator": "Frostadamus"
+  },
+  {
+   "id": "unPDx03vAs4",
+   "from": "so how much does the tier",
+   "to": "800 gold for the entire set",
+   "farm": "5 · TIER 0.5 COST",
+   "detail": "600–800 gold",
+   "creator": "Frostadamus"
+  },
+  {
+   "id": "unPDx03vAs4",
+   "from": "now the gold cost",
+   "to": "pants as well",
+   "farm": "5 · THE REAL COST: TIME",
+   "detail": "30 UBRS runs for one drop",
+   "creator": "Frostadamus"
+  },
+  {
+   "id": "Pu6sNC0ZJx4",
+   "from": "here's the thing too like i don't know if 0.5",
+   "to": "commit your time to that",
+   "farm": "5 · THE COUNTERPOINT",
+   "detail": "maybe not your raid gear",
+   "creator": "Kargoz"
+  },
+  {
+   "id": "gsp8DRiO9IA",
+   "from": "so if you come in here into the champions hall",
+   "to": "this is a really good set of gear",
+   "farm": "6 · FREE PRE-BIS FROM PVP",
+   "detail": "level 55 honor set · no rank needed",
+   "creator": "hammerdance"
+  },
+  {
+   "id": "gsp8DRiO9IA",
+   "from": "if i'm going to be replacing",
+   "to": "in less than a month anyway",
+   "farm": "6 · FREE PRE-BIS FROM PVP",
+   "detail": "honor + marks instead of gold",
+   "creator": "hammerdance"
+  },
+  {
+   "id": "Pu6sNC0ZJx4",
+   "from": "av is the best thing you can do",
+   "to": "don julio's is insane",
+   "farm": "7 · GRIND ALTERAC VALLEY",
+   "detail": "weapons · shield · Don Julio's Band",
+   "creator": "Kargoz"
+  },
+  {
+   "id": "Pu6sNC0ZJx4",
+   "from": "rip the band-aid off right now",
+   "to": "a little more casual",
+   "farm": "7 · AV EXALTED IN 2–3 DAYS",
+   "detail": "3–5 minute games",
+   "creator": "Kargoz"
+  },
+  {
+   "id": "iDfOHBuptLU",
+   "from": "now another thing to think about",
+   "to": "completed before then",
+   "farm": "8 · ONYXIA ATTUNEMENT",
+   "detail": "raid opens December 9",
+   "creator": "Mobalytics"
+  },
+  {
+   "id": "eukApZy6sBQ",
+   "from": "alliance can start the",
+   "to": "complete this quest",
+   "farm": "8 · ONYXIA ATTUNEMENT",
+   "detail": "Alliance: Burning Steppes · Horde: Kargath",
+   "creator": "Sardaco"
+  },
+  {
+   "id": "eukApZy6sBQ",
+   "from": "another thing you could do is farm the key",
+   "to": "the first 10-man dungeon in the game",
+   "farm": "9 · UPPER BLACKROCK SPIRE KEY",
+   "detail": "LBRS gems → Seal of Ascension",
+   "creator": "Sardaco"
+  },
+  {
+   "id": "Pu6sNC0ZJx4",
+   "from": "do your professions while they're cheap",
+   "to": "start doing that stuff",
+   "farm": "10 · PROFESSIONS & TRANSMUTES",
+   "detail": "mats are cheap · cooldowns sell for ~30g",
+   "creator": "Kargoz"
+  },
+  {
+   "id": "eukApZy6sBQ",
+   "from": "make sure you are enchanting your gear",
+   "to": "the raid or at least whatever cheaper version of an enchant that you can afford",
+   "farm": "11 · ENCHANTS",
+   "detail": "don't show up naked",
+   "creator": "Sardaco"
+  },
+  {
+   "id": "eukApZy6sBQ",
+   "from": "these consumables are extremely important",
+   "to": "comes out in december",
+   "farm": "11 · CONSUMABLES",
+   "detail": "re-buff after every wipe",
+   "creator": "Sardaco"
+  },
+  {
+   "id": "Pu6sNC0ZJx4",
+   "from": "and then i would actually focus on raw gold farms",
+   "to": "raw gold farms are king right now",
+   "farm": "12 · THEN: GOLD FOR YOUR EPIC MOUNT",
+   "detail": "1,000g (900g honored)",
+   "creator": "Kargoz"
+  },
+  {
+   "id": "iDfOHBuptLU",
+   "from": "one thing i will say about gold though",
+   "to": "before you know it",
+   "farm": "12 · DON'T STRESS ABOUT GOLD",
+   "detail": "it comes passively",
+   "creator": "Mobalytics"
+  },
+  {
+   "id": "iDfOHBuptLU",
+   "from": "at the end of the day guys this is a game",
+   "to": "got to play",
+   "farm": "ENJOY IT",
+   "detail": "",
+   "creator": "Mobalytics"
+  }
+ ]
+}

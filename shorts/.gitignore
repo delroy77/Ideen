@@ -7,3 +7,6 @@ __pycache__/
 auto/skipped.json
 weekly/
 auto/candidates.json
+# Google OAuth: client secret and refresh token never go to GitHub
+auto/client_secret*.json
+auto/yt_token.json

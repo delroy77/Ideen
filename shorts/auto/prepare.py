@@ -4,13 +4,16 @@ Writes <folder>/src/video.info.json, captions.txt ("[h:mm:ss] text" per 30 s) an
 heatmap.txt (most-watched moments, if YouTube has them).
 """
 import datetime, glob, os, subprocess, sys
-from common import YTDLP, load
+from common import COOKIES, YTDLP, load
 
 folder, url = sys.argv[1:3]
 src = os.path.join(folder, "src")
 os.makedirs(src, exist_ok=True)
 def fetch(langs):
-    return subprocess.run(YTDLP + ["--skip-download", "--write-info-json", "--write-auto-subs", "--write-subs",
+    # without cookies YouTube often answers "Sign in to confirm you're not a bot" -> retry with Firefox cookies
+    return run(langs, []) and run(langs, COOKIES)
+def run(langs, extra):
+    return subprocess.run(YTDLP + extra + ["--skip-download", "--write-info-json", "--write-auto-subs", "--write-subs",
                                    "--sub-langs", langs, "--sub-format", "json3",
                                    "-o", os.path.join(src, "video.%(ext)s"), url]).returncode
 
